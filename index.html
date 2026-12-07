@@ -21,9 +21,11 @@
 <meta name="twitter:description" content="Amplify your intelligence. Expand your capabilities.">
 <meta name="twitter:image" content="https://intelligenceamplification.github.io/assets/og-v2.png">
 <link rel="stylesheet" href="assets/release-1/explorer-D9feSOGG.css">
-<link rel="stylesheet" href="assets/ia-redesign.css?v=agent-work-review">
+<link rel="stylesheet" href="assets/ia-redesign.css?v=agent-work-grounded">
+<link rel="stylesheet" href="assets/ia-builder.css?v=workspaces">
 <script defer src="assets/release-1/explorer-Y6v3qbcN.js"></script>
-<script defer src="assets/ia-redesign.js?v=agent-work-review-2"></script>
+<script defer src="assets/ia-redesign.js?v=workspaces"></script>
+<script defer src="assets/ia-builder.js?v=workspaces"></script>
 <style id="design">
   :root{color-scheme:light;--paper:#f6f7f9;--ink:#161c24;--muted:#4e5a67;--blue:#264964;--rule:#bbc5ce;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,sans-serif}
   *{box-sizing:border-box}
@@ -155,68 +157,100 @@
       </ul>
     </nav>
   </section>
-  <section id="experiences" class="wide" aria-labelledby="experiences-title" hidden>
+  <section id="experiences" aria-labelledby="experiences-title" hidden>
     <button class="link back-link" data-page="home">← Home</button>
-    <h1 id="experiences-title" tabindex="-1">See AI do the work.</h1>
-    <p class="anchor">Give an AI agent a job. See how it uses the records, prepares a result, and brings a decision back to you.</p>
-    <p class="quiet case-format">Choose a guided simulation. Both use fictional records.</p>
-    <div class="artifact-row">
-      <p class="eyeline">When the facts are unclear · Paralegal</p>
-      <button class="link" data-page="case-chronology">Did the vendor agree to replace the units? →</button>
-      <p>Separate what the records show from what someone remembers.</p>
+    <div class="builder-spread">
+      <div class="builder-intro">
+        <h1 id="experiences-title" tabindex="-1">See AI do <span>the work.</span></h1>
+        <p class="anchor">A California painter knows his craft. In plain language, he can ask an AI agent to build the website and tools his studio needs.</p>
+        <blockquote class="builder-brief">“Build a site for my work and an app that turns materials, time, and framing into a quote I can share.”</blockquote>
+        <p class="builder-credit">Coast &amp; Canvas is a fictional studio. Both products were built with Codex from the brief.</p>
+      </div>
+      <div class="builder-output">
+        <div class="builder-types" role="group" aria-label="Choose a working product">
+          <button type="button" data-builder-type="portfolio" aria-controls="builder-portfolio" aria-pressed="true">Portfolio website</button>
+          <button type="button" data-builder-type="quote" aria-controls="builder-quote" aria-pressed="false">Commission app</button>
+        </div>
+        <figure class="builder-preview" id="builder-portfolio">
+          <iframe src="builds/canvas-studio/portfolio.html" title="Working artist portfolio website"></iframe>
+          <figcaption><span>Explore the work and prepare a commission inquiry.</span><a href="builds/canvas-studio/portfolio.html" target="_blank" rel="noopener">Open the website ↗</a></figcaption>
+        </figure>
+        <figure class="builder-preview" id="builder-quote" hidden>
+          <iframe src="builds/canvas-studio/quote.html" title="Working commission quote app"></iframe>
+          <figcaption><span>Change a rate or add a line. The quote updates as you work.</span><a href="builds/canvas-studio/quote.html" target="_blank" rel="noopener">Open the app ↗</a></figcaption>
+        </figure>
+      </div>
     </div>
-    <div class="artifact-row">
-      <p class="eyeline">When the goal is clear · Physician</p>
-      <button class="link" data-page="case-referrals">Make every pending referral visible. →</button>
-      <p>Build a follow-up queue from scattered updates and flag gaps in ownership.</p>
+    <div class="builder-context" id="workspaces">
+      <h2>What would you build?</h2>
+      <div class="workspace-index builder-types" role="group" aria-label="Choose a profession">
+        <button type="button" data-builder-type="law" aria-controls="workspace-law" aria-pressed="true">Law</button>
+        <button type="button" data-builder-type="medicine" aria-controls="workspace-medicine" aria-pressed="false">Medicine</button>
+        <button type="button" data-builder-type="college" aria-controls="workspace-college" aria-pressed="false">College</button>
+        <button type="button" data-builder-type="trades" aria-controls="workspace-trades" aria-pressed="false">Trades</button>
+      </div>
+      <article class="workspace" id="workspace-law">
+        <div><h3>A case you can trace.</h3><p>Give a lawyer and paralegal a shared timeline that links every claim to the exhibit behind it.</p></div>
+        <div class="workspace-paper">
+          <p class="workspace-label">Exhibit P-02 · March 11 email</p>
+          <p class="workspace-display">The vendor is reviewing replacement options.</p>
+          <button type="button" class="link" data-page="case-chronology">Compare the three records →</button>
+        </div>
+      </article>
+      <article class="workspace" id="workspace-medicine" hidden>
+        <div><h3>See who’s still waiting.</h3><p>Give a physician’s team a review queue that brings bookings and referrals together before anyone changes the record.</p></div>
+        <div class="workspace-paper">
+          <p class="workspace-label">Referral review · Fictional records</p>
+          <p class="workspace-display">One confirmed visit. One held slot.</p>
+          <button type="button" class="link" data-page="case-referrals">Reconcile the referral list →</button>
+        </div>
+      </article>
+      <article class="workspace" id="workspace-college" hidden>
+        <div><h3>Give your ideas a stage.</h3><p>A college student builds a capstone site with a rehearsal clock. Try allocating time to the argument, the evidence, and the questions.</p></div>
+        <div class="workspace-paper">
+          <label class="workspace-label" for="rehearsal-part">Rehearsal segment</label>
+          <select id="rehearsal-part"><option value="60">Opening · 1 minute</option><option value="180">Evidence · 3 minutes</option><option value="120">Questions · 2 minutes</option></select>
+          <p class="workspace-display workspace-time" id="rehearsal-time" role="timer" aria-label="Time remaining">1:00</p>
+          <div class="workspace-actions"><button type="button" class="link" id="rehearsal-toggle">Start rehearsal</button><button type="button" class="link" id="rehearsal-reset">Reset</button></div>
+        </div>
+      </article>
+      <article class="workspace" id="workspace-trades" hidden>
+        <div><h3>Price the job on site.</h3><p>A cabinet installer builds an estimating tool for built-ins. Change the labor and materials to see how a quote moves.</p></div>
+        <form class="workspace-paper" id="trade-estimate">
+          <div class="workspace-fields">
+            <label>Labor hours<input name="hours" type="number" min="0" max="1000" step=".25" value="6" required></label>
+            <label>Hourly rate ($)<input name="rate" type="number" min="0" max="10000" step=".01" value="80" required></label>
+            <label>Materials ($)<input name="materials" type="number" min="0" max="1000000" step=".01" value="240" required></label>
+          </div>
+          <p class="workspace-label">Estimated total</p>
+          <output class="workspace-display" id="trade-total">$720.00</output>
+        </form>
+      </article>
     </div>
-    <details id="transfer-work">
-      <summary>See how these moves apply to your work</summary>
-      <dl class="transfer-list">
-        <dt>Software engineering</dt><dd>Turn conflicting load-test and failure-mode reports into a rollout decision with explicit release gates.</dd>
-        <dt>Software development</dt><dd>Turn a clear bug report into a regression test and a reviewable patch. Check whether the test fails before the fix and passes after.</dd>
-        <dt>Graphic design</dt><dd>Turn competing stakeholder requests into two layouts that can be compared against the audience, brand rules, and production constraints.</dd>
-        <dt>Writing</dt><dd>Turn transcripts and notes into a publishable draft. Trace attributed quotes and keep unsupported claims open for reporting.</dd>
-        <dt>Rideshare and gig work</dt><dd>Compare offers using the same time and cost assumptions, including unpaid pickup time. Keep estimated and observed earnings separate.</dd>
-        <dt>Independent contracting</dt><dd>Turn a vague request into scope, deliverables, and acceptance criteria that both sides can review before work starts.</dd>
-        <dt>Nursing</dt><dd>Turn an existing shift record into an open-task list. Keep pending items visible and confirm responsibility at handoff.</dd>
-      </dl>
-    </details>
   </section>
-  <section id="case-chronology" class="wide example-case" aria-labelledby="case-chronology-title" hidden>
-    <button class="link back-link" data-page="experiences">← Experiences</button>
-    <p class="eyeline">Paralegal · Fictional records</p>
-    <h1 id="case-chronology-title" tabindex="-1">Did the vendor agree to replace the units?</h1>
-    <p class="anchor">An attorney needs a chronology. The buyer remembers a promise, but the records are mixed.</p>
-    <div class="case-brief">
-      <h2>Give the agent a job</h2>
-      <p>Read the three records, build a dated chronology, and flag any claim the records leave unresolved.</p>
-      <button type="button" class="solid case-run" aria-controls="chronology-run" aria-expanded="false">Run the simulation →</button>
-    </div>
-    <details class="case-source">
-      <summary>Read the three records</summary>
-      <dl class="transfer-list">
+  <section id="case-chronology" class="example-case" aria-labelledby="case-chronology-title" hidden>
+    <button class="link back-link" data-page="experiences" data-return-to="workspace-law">← Workspaces</button>
+    <div class="builder-spread case-spread">
+      <div class="builder-intro">
+        <p class="workspace-label">Paralegal &amp; lawyer · Guided simulation</p>
+        <h1 id="case-chronology-title" tabindex="-1">Did the vendor <span>make a promise?</span></h1>
+        <p class="anchor">An attorney needs a chronology. The buyer remembers a promise, but the records are mixed.</p>
+        <blockquote class="builder-brief case-brief"><p>“Build a timeline from the exhibits. Cite each entry and flag any claim that needs evidence.”</p></blockquote>
+      </div>
+      <div class="workspace-paper case-paper">
+        <h2>Matter records</h2>
+        <p class="workspace-label">Fictional records</p>
+        <dl class="case-records">
         <dt>P-01 · March 4 email</dt><dd>The buyer reports defects and asks the vendor to propose a remedy by March 10.</dd>
         <dt>P-02 · March 11 email</dt><dd>The vendor acknowledges the complaint and says it is reviewing replacement options. It gives no delivery date.</dd>
         <dt>P-03 · Undated staff note</dt><dd>A buyer employee writes, “I understood replacements would be sent.” The note gives no direct quote from the vendor.</dd>
       </dl>
-    </details>
-    <div id="chronology-run" class="case-run-result" hidden>
-      <div class="case-draft">
-        <h2 tabindex="-1">What the agent did</h2>
-        <ol class="case-trace">
-          <li>Read two emails and an undated staff note.</li>
-          <li>Extracted dates and statements into a chronology with record IDs.</li>
-          <li>Flagged March 10 and the reported promise for review.</li>
-        </ol>
-        <p>“I found a March 10 date and a staff note about replacements. What do these records establish?”</p>
-      </div>
-      <button type="button" class="solid case-review" aria-controls="chronology-choices" aria-expanded="false">Review the agent’s work →</button>
-      <fieldset id="chronology-choices" class="case-choices" hidden><legend tabindex="-1">Your call</legend>
-        <button type="button" class="tile" data-case-choice="accept">Record a missed delivery deadline</button>
-        <button type="button" class="tile" data-case-choice="revise">Separate the request from any agreement</button>
+      <fieldset id="chronology-choices" class="case-choices"><legend>Your call</legend>
+        <button type="button" class="link" data-case-choice="accept">Record a missed delivery deadline</button>
+        <button type="button" class="link" data-case-choice="revise">Separate the request from any agreement</button>
       </fieldset>
-      <p class="case-status quiet" role="status"></p>
+        <p class="case-status" role="status"></p>
+      </div>
     </div>
     <section class="case-result structure" hidden>
       <h2 tabindex="-1">Review the finished chronology</h2>
@@ -226,49 +260,64 @@
       <section><h2>Still open</h2><p>Find a direct vendor confirmation before recording an agreement or a missed delivery deadline.</p></section>
       <button type="button" class="solid case-download">Download the chronology ↓</button>
     </section>
-  </section>
-  <section id="case-referrals" class="wide example-case" aria-labelledby="case-referrals-title" hidden>
-    <button class="link back-link" data-page="experiences">← Experiences</button>
-    <p class="eyeline">Physician · Fictional administrative records</p>
-    <h1 id="case-referrals-title" tabindex="-1">Make every pending referral visible.</h1>
-    <p class="anchor">The physician wants one place to see every referral awaiting acknowledgment.</p>
-    <div class="case-brief">
-      <h2>Give the agent a job</h2>
-      <p>Reconcile the referral log, team message, and intake note. Prepare a queue with a next action for every pending referral.</p>
-      <button type="button" class="solid case-run" aria-controls="referrals-run" aria-expanded="false">Run the simulation →</button>
-    </div>
-    <details class="case-source">
-      <summary>Read the three referral updates</summary>
-      <dl class="transfer-list">
-        <dt>R-01 · Referral log</dt><dd>Cardiology acknowledged receipt on Monday.</dd>
-        <dt>R-02 · Team message</dt><dd>Dermatology acknowledgment pending. The referral coordinator is assigned to check by Thursday.</dd>
-        <dt>R-03 · Intake note</dt><dd>Physiotherapy acknowledgment pending. The note names no owner or due date.</dd>
-      </dl>
-    </details>
-    <div id="referrals-run" class="case-run-result" hidden>
-      <div class="case-draft">
-        <h2 tabindex="-1">What the agent did</h2>
+    <details class="case-method">
+      <summary>How the simulated review was prepared</summary>
         <ol class="case-trace">
-          <li>Matched each update to its referral.</li>
-          <li>Reconciled three referrals into one acknowledged and two pending.</li>
-          <li>Prepared the queue and found one pending referral without a confirmed owner.</li>
+          <li>Searched the matter file for the replacement and March 10 references. Found two emails and an undated staff note.</li>
+          <li>Compared the records and drafted a chronology with a record ID on each row.</li>
+          <li>Paused before marking the promise as established in the review copy.</li>
         </ol>
-        <p>“Dermatology has an assigned next step. Physiotherapy is also pending. How should I handle its missing owner?”</p>
+    </details>
+    <details class="case-provenance">
+      <summary>From practice</summary>
+      <p>King &amp; Wood Mallesons used Harvey Vault to build chronologies and witness tables from 140 sets of meeting minutes. A senior litigation paralegal writing for NALA describes the parallel job of checking what the records establish and what is missing. <a href="https://www.harvey.ai/customers/kwm">Harvey case study</a> · <a href="https://nala.org/the-litigation-paralegal-as-legal-ai-influencer-q3-2026-facts-findings/">NALA practitioner account</a></p>
+      <p>Harvey lists Claude Opus 5.5 and GPT‑6.2 Astra and Sol as available. The case study leaves the model used for that chronology unspecified. <a href="https://help.harvey.ai/release-notes/category/model-updates">Harvey model release notes</a></p>
+    </details>
+  </section>
+  <section id="case-referrals" class="example-case" aria-labelledby="case-referrals-title" hidden>
+    <button class="link back-link" data-page="experiences" data-return-to="workspace-medicine">← Workspaces</button>
+    <div class="builder-spread case-spread">
+      <div class="builder-intro">
+        <p class="workspace-label">Physician · Guided simulation</p>
+        <h1 id="case-referrals-title" tabindex="-1">One visit <span>is booked.</span></h1>
+        <p class="anchor">Two referrals still show as pending. The scheduler has newer information.</p>
+        <blockquote class="builder-brief case-brief"><p>“Match the booking records to the referral list. Update confirmed visits and keep held slots pending.”</p></blockquote>
       </div>
-      <button type="button" class="solid case-review" aria-controls="referrals-choices" aria-expanded="false">Review the agent’s work →</button>
-      <fieldset id="referrals-choices" class="case-choices" hidden><legend tabindex="-1">Your call</legend>
-        <button type="button" class="tile" data-case-choice="accept">Assign it to the coordinator</button>
-        <button type="button" class="tile" data-case-choice="revise">Keep it visible and request confirmation</button>
+      <div class="workspace-paper case-paper">
+        <h2>Scheduling and referral records</h2>
+        <p class="workspace-label">Fictional records</p>
+        <dl class="case-records">
+        <dt>S-01 · Scheduling record</dt><dd>R-021 has a confirmed appointment on December 3 at 10 a.m.</dd>
+        <dt>S-02 · Scheduling record</dt><dd>R-022 has a slot held for December 4. Confirmation is pending.</dd>
+        <dt>E-01 · Electronic health record</dt><dd>R-021 and R-022 both show “awaiting scheduling.”</dd>
+      </dl>
+      <fieldset id="referrals-choices" class="case-choices"><legend>Which update should go through?</legend>
+        <button type="button" class="link" data-case-choice="accept">Mark both visits scheduled</button>
+        <button type="button" class="link" data-case-choice="revise">Update the confirmed visit only</button>
       </fieldset>
-      <p class="case-status quiet" role="status"></p>
+        <p class="case-status" role="status"></p>
+      </div>
     </div>
     <section class="case-result structure" hidden>
-      <h2 tabindex="-1">Review the finished queue</h2>
-      <section><h2>Dermatology · R-02</h2><p>Awaiting acknowledgment. Referral coordinator to check by Thursday.</p></section>
-      <section><h2>Physiotherapy · R-03</h2><p>Awaiting acknowledgment. Next action: confirm the owner and due date with the referral team.</p></section>
-      <section><h2>Reconciliation</h2><p>Two pending referrals from three updates. Cardiology is outside the queue because receipt is confirmed in R-01.</p></section>
-      <button type="button" class="solid case-download">Download the queue ↓</button>
+      <h2 tabindex="-1">The referral list, reconciled</h2>
+      <section><h2>R-021 · Visit scheduled</h2><p>Simulated update approved. December 3 at 10 a.m., verified against S-01. The referral leaves the scheduling follow-up list.</p></section>
+      <section><h2>R-022 · Awaiting scheduling</h2><p>The held slot stays pending. The team still needs a confirmed booking. Source S-02.</p></section>
+      <section><h2>Update record</h2><p>One simulated status change and one referral still pending. Both remain traceable to E-01.</p></section>
+      <button type="button" class="solid case-download">Download the update record ↓</button>
     </section>
+    <details class="case-method">
+      <summary>How the simulated review was prepared</summary>
+        <ol class="case-trace">
+          <li>Matched both referrals across the scheduler and the health record.</li>
+          <li>Prepared a “visit scheduled” update for R-021 using its confirmed appointment.</li>
+          <li>Left R-022 pending and paused for approval before writing back.</li>
+        </ol>
+    </details>
+    <details class="case-provenance">
+      <summary>From practice</summary>
+      <p>OpenAI reports that Assort used Codex computer use to record a scheduled referral in athenahealth when that step required the health record’s interface. This simulation adds a review step and a tentative booking so visitors can decide which change to approve. <a href="https://openai.com/index/advancing-computer-use-for-healthcare-teams/">Assort workflow reported by OpenAI</a></p>
+      <p>OpenAI separately offers healthcare configurations of GPT‑6.2 Astra and Sol. The Assort write-back account names Codex and leaves the underlying model unspecified. <a href="https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/">OpenAI healthcare model update</a></p>
+    </details>
   </section>
   <section id="handoff" class="wide" aria-labelledby="handoff-title" hidden>
     <button class="link back-link" data-page="experiences">← Experiences</button>

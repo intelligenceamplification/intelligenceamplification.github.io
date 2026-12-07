@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coast &amp; Canvas · Quote studio</title>
+<link rel="stylesheet" href="studio.css">
+<script defer src="quote.js"></script>
+</head>
+<body class="quote-page">
+<main class="quote-shell">
+  <p class="studio-name">Coast &amp; Canvas</p>
+  <h1>Studio quote.</h1>
+  <form id="quote">
+    <div class="quote-meta">
+      <label>Quote for <input name="client" maxlength="100" placeholder="Client name"></label>
+      <label>Project <input name="project" maxlength="100" value="Original canvas commission"></label>
+    </div>
+    <div class="quote-lines">
+      <div class="quote-labels" aria-hidden="true"><span>Item</span><span>Qty</span><span>Rate</span><span>Amount</span><span></span></div>
+      <div id="lines"></div>
+    </div>
+    <button type="button" id="add" class="quiet-action">+ Add line</button>
+    <div class="quote-footer">
+      <div><span class="caption">Total estimate</span><output id="total" aria-live="polite"></output></div>
+      <button class="primary" type="submit">Download quote ↓</button>
+    </div>
+    <p id="quote-status" class="caption" role="status"></p>
+  </form>
+</main>
+<template id="line">
+  <div class="quote-line">
+    <input class="item" aria-label="Item" maxlength="120" required>
+    <input class="qty" type="number" aria-label="Quantity" inputmode="decimal" min="0.01" max="9999" step="0.01" required>
+    <input class="rate" type="number" aria-label="Unit rate in dollars" inputmode="decimal" min="0" max="999999" step="0.01" required>
+    <output class="amount"></output>
+    <button class="remove quiet-action" type="button" aria-label="Remove line">×</button>
+  </div>
+</template>
+</body>
+</html>

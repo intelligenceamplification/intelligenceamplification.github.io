@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coast &amp; Canvas · Original paintings</title>
+<link rel="stylesheet" href="studio.css">
+<script defer src="portfolio.js"></script>
+</head>
+<body class="portfolio-page">
+<header class="portfolio-header">
+  <a href="#top">Coast &amp; Canvas</a>
+  <nav aria-label="Portfolio"><a href="#work">Work</a><a href="#inquire">Commissions</a></nav>
+</header>
+<main class="portfolio-shell" id="top">
+  <div class="portfolio-intro">
+    <div><p class="studio-name">An independent California studio</p><h1>Where land<br>meets sea.</h1></div>
+    <p>Original acrylic paintings shaped by the light, tide, and weather of the Pacific coast.</p>
+  </div>
+  <figure class="portfolio-art" id="work">
+    <img src="headlands.png" width="1536" height="1024" alt="Abstract coastal painting in slate blue, rust, and pale fog">
+    <figcaption><div><strong>Headlands in fog</strong><br><span>Acrylic on canvas · 24 × 36 in</span></div><a href="#inquire">Inquire about this piece →</a></figcaption>
+  </figure>
+  <section id="inquire" class="portfolio-inquiry">
+    <h2>Make it yours.</h2>
+    <p>Choose an inquiry and prepare a note you can save. This studio is fictional.</p>
+    <form id="inquiry">
+      <label>I’m interested in
+        <select name="subject"><option>Headlands in fog</option><option>A new commission</option></select>
+      </label>
+      <label>Your note<textarea name="note" rows="3" maxlength="700" placeholder="A size, a space, or a piece you have in mind…"></textarea></label>
+      <button type="submit" class="primary">Prepare inquiry →</button>
+    </form>
+    <div id="inquiry-result" hidden>
+      <h3 tabindex="-1">Your inquiry draft</h3>
+      <pre id="inquiry-draft"></pre>
+      <button type="button" class="quiet-action" id="save-inquiry">Download draft ↓</button>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -91,27 +91,11 @@ const caseResponses = {
     'That distinction matters. The March 10 date was a request, and the only reference to a promise is an undated staff note.'
   ],
   'case-referrals': [
-    'R-03 names no owner. Assigning one here would turn an assumption into a task assignment.',
-    'The queue now accounts for every pending referral. R-03 stays visible with its owner and deadline marked for confirmation.'
+    'S-02 shows a held slot. Only S-01 confirms a booking, so updating both would misstate R-022’s status.',
+    'Approved in the simulation. R-021 moves to “visit scheduled.” R-022 stays on the follow-up list.'
   ]
 };
 for (const example of document.querySelectorAll('.example-case')) {
-  const run = example.querySelector('.case-run');
-  const trace = example.querySelector('.case-run-result');
-  const review = example.querySelector('.case-review');
-  const decision = example.querySelector('.case-choices');
-  run.addEventListener('click', () => {
-    trace.hidden = false;
-    run.setAttribute('aria-expanded', 'true');
-    run.hidden = true;
-    trace.querySelector('h2').focus();
-  });
-  review.addEventListener('click', () => {
-    decision.hidden = false;
-    review.setAttribute('aria-expanded', 'true');
-    review.hidden = true;
-    decision.querySelector('legend').focus();
-  });
   const result = example.querySelector('.case-result');
   const status = example.querySelector('.case-status');
   const choices = example.querySelectorAll('[data-case-choice]');
@@ -123,7 +107,6 @@ for (const example of document.querySelectorAll('.example-case')) {
       status.textContent = caseResponses[example.id][Number(revised)];
       result.hidden = !revised;
       if (revised) result.querySelector('h2').focus();
-      else example.querySelector('.case-source').open = true;
     });
   }
   example.querySelector('.case-download').addEventListener('click', () => {
@@ -133,10 +116,13 @@ for (const example of document.querySelectorAll('.example-case')) {
     );
     const job = example.querySelector('.case-brief p').textContent;
     const actions = [...example.querySelectorAll('.case-trace li')].map(item => item.textContent);
+    const sources = [...example.querySelectorAll('.case-provenance a')].map(link =>
+      link.textContent + ' — ' + link.href
+    );
     const notes = document.createElement('pre');
     notes.textContent = [title, 'Guided simulation · Intelligence Amplification',
       'Assigned work\n' + job, 'Agent’s work\n' + actions.join('\n'),
-      'Review decision\n' + status.textContent, 'Final artifact\n' + entries.join('\n\n')].join('\n\n');
+      'Review decision\n' + status.textContent, 'Final artifact\n' + entries.join('\n\n'), 'Workflow references\n' + sources.join('\n')].join('\n\n');
     const artifact = '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Experience record</title>' +
       '<style>body{max-width:42rem;margin:3rem auto;padding:0 1rem;font:1.1rem/1.55 Georgia,serif;color:#161c24}pre{font:inherit;white-space:pre-wrap}</style>' +
       notes.outerHTML + '</html>';
