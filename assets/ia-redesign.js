@@ -39,7 +39,7 @@ for (const list of document.querySelectorAll('.reading-list')) {
 
 pick('capability-explorer').addEventListener('click', event => {
   const link = event.target.closest('a');
-  const target = {'#practice': 'apps', '#visit-takeaway': 'experiences'}[link?.getAttribute('href')];
+  const target = {'#practice': 'experiences', '#visit-takeaway': 'experiences'}[link?.getAttribute('href')];
   if (!target) return;
   event.preventDefault();
   show(target);

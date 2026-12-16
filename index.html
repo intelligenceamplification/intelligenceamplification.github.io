@@ -22,9 +22,9 @@
 <meta name="twitter:image" content="https://intelligenceamplification.github.io/assets/og-v2.png">
 <link rel="stylesheet" href="assets/release-1/explorer-D9feSOGG.css">
 <link rel="stylesheet" href="assets/ia-redesign.css?v=agent-work-grounded">
-<link rel="stylesheet" href="assets/ia-builder.css?v=workspaces">
+<link rel="stylesheet" href="assets/ia-builder.css?v=closing-a-story">
 <script defer src="assets/release-1/explorer-Y6v3qbcN.js"></script>
-<script defer src="assets/ia-redesign.js?v=workspaces"></script>
+<script defer src="assets/ia-redesign.js?v=editorial-showcase"></script>
 <script defer src="assets/ia-builder.js?v=workspaces"></script>
 <style id="design">
   :root{color-scheme:light;--paper:#f6f7f9;--ink:#161c24;--muted:#4e5a67;--blue:#264964;--rule:#bbc5ce;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,sans-serif}
@@ -91,7 +91,7 @@
   .home-hero img{width:100%;height:auto;min-width:0;mix-blend-mode:multiply}
   .home-hero .anchor{max-width:33ch}
   .home-hero .actions{margin-top:1.9rem}
-  .home-doors{list-style:none;margin:2.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,3vw,2.55rem)}
+  .home-doors{list-style:none;margin:2.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,3vw,2.55rem)}
   .home-doors :is(a,button),.artifact-row :is(a,button){font-family:var(--serif);font-size:clamp(1.13rem,2vw,1.4rem);text-align:left}
   .home-doors button{padding:0}
   .home-doors small,.artifact-row p{display:block;color:var(--muted);font-size:.88rem;margin:.4rem 0 0}
@@ -144,14 +144,13 @@
         <h1 id="home-title" tabindex="-1">Amplify your<br>intelligence.</h1>
         <p class="anchor">What can you do with AI that you couldn’t do before?</p>
         <div class="actions">
-          <button class="solid" id="home-experience">Explore an experience →</button>
+          <button class="solid" id="home-experience">See AI do the work →</button>
         </div>
       </div>
       <img src="assets/hero-lens-engraved.png" width="1448" height="1086" alt="Transparent optical form bearing the letters IA">
     </div>
     <nav aria-label="Explore Intelligence Amplification">
       <ul class="home-doors">
-        <li class="pane"><button class="link" id="home-apps">Working applications →</button><small>Aware Presence and Nuevo Flow</small></li>
         <li class="pane"><button class="link" id="home-evidence">The accelerating curve →</button><small>Evidence and methods</small></li>
         <li class="pane"><button class="link" data-page="book">Living Book →</button><small>Desmond Wood’s evolving public text</small></li>
       </ul>
@@ -159,12 +158,61 @@
   </section>
   <section id="experiences" aria-labelledby="experiences-title" hidden>
     <button class="link back-link" data-page="home">← Home</button>
+    <div class="builder-intro showcase-intro">
+      <h1 id="experiences-title" tabindex="-1">See AI do <span>the work.</span></h1>
+      <p class="anchor">I built these with AI agents. Open them and try the work for yourself.</p>
+    </div>
+    <div class="showcase-artifacts">
+      <article class="showcase-artifact">
+        <img src="assets/showcase/aware-presence-dusk.jpg" width="1120" height="630" alt="Aware Presence Practice Space at dusk, with breathing and attentive living options">
+        <div class="showcase-caption">
+          <p class="showcase-kicker">Mind training</p>
+          <h2>Aware Presence</h2>
+          <p>Try a guided breathing practice or explore The Living Circle.</p>
+          <p>I turned my contemplative teaching into a guided practice people can use on the web and iPhone.</p>
+          <a class="showcase-action" href="https://aware-presence.vercel.app/" target="_blank" rel="noopener">Open Aware Presence ↗</a>
+        </div>
+      </article>
+      <article class="showcase-artifact">
+        <figure class="showcase-expression" aria-labelledby="showcase-expression-title">
+          <figcaption class="showcase-expression-head">
+            <div><p class="showcase-kicker">Expression X-Ray</p><h3 id="showcase-expression-title">Closing a story</h3></div>
+            <span class="showcase-expression-level">B1 · Lesson excerpt</span>
+          </figcaption>
+          <div class="showcase-expression-rows">
+            <section class="showcase-expression-row ray-en" aria-labelledby="ray-en-label">
+              <h4 id="ray-en-label">English <small>Meaning anchor</small></h4>
+              <p lang="en">In the end, we understood that <mark>the delay had saved us from</mark> a bigger problem.</p>
+              <p class="ray-note"><strong>Had saved</strong> puts the benefit of the delay before the moment we realized it.</p>
+            </section>
+            <section class="showcase-expression-row ray-es" aria-labelledby="ray-es-label">
+              <h4 id="ray-es-label">Spanish</h4>
+              <p lang="es">Al final entendimos que <mark>el retraso nos había evitado</mark> un problema mayor.</p>
+              <p class="ray-note"><strong lang="es">Nos</strong> tells us who was spared the problem; <strong lang="es">había evitado</strong> puts it before the realization.</p>
+            </section>
+            <section class="showcase-expression-row ray-vi" aria-labelledby="ray-vi-label">
+              <h4 id="ray-vi-label">Vietnamese</h4>
+              <p lang="vi">Cuối cùng chúng tôi hiểu rằng <mark>sự chậm trễ đã giúp mình tránh được</mark> một vấn đề lớn hơn.</p>
+              <p class="ray-note"><strong lang="vi">Đã</strong> marks the past. <strong lang="vi">Giúp mình tránh được</strong> expresses “helped us avoid” the problem.</p>
+            </section>
+          </div>
+        </figure>
+        <div class="showcase-caption">
+          <p class="showcase-kicker">Language stacking · Expression X-Ray</p>
+          <h2>Nuevo Flow</h2>
+          <p>One thought, three ways to build it. Expression X-Ray compares how Spanish and Vietnamese tell the same story, with English as the meaning anchor.</p>
+          <p>Follow the highlighted phrase to see how each language puts the delay before the moment of realization.</p>
+          <a class="showcase-action" href="https://linguathread.vercel.app/" target="_blank" rel="noopener">Open Nuevo Flow ↗</a>
+        </div>
+      </article>
+    </div>
+    <div class="builder-context showcase-studio">
     <div class="builder-spread">
       <div class="builder-intro">
-        <h1 id="experiences-title" tabindex="-1">See AI do <span>the work.</span></h1>
-        <p class="anchor">A California painter knows his craft. In plain language, he can ask an AI agent to build the website and tools his studio needs.</p>
+        <h2 class="showcase-studio-title">Coast &amp; Canvas</h2>
+        <p class="anchor">A working portfolio and commission calculator for a fictional artist’s studio.</p>
         <blockquote class="builder-brief">“Build a site for my work and an app that turns materials, time, and framing into a quote I can share.”</blockquote>
-        <p class="builder-credit">Coast &amp; Canvas is a fictional studio. Both products were built with Codex from the brief.</p>
+        <p class="builder-credit">Both tools were built with Codex from the same brief.</p>
       </div>
       <div class="builder-output">
         <div class="builder-types" role="group" aria-label="Choose a working product">
@@ -181,6 +229,11 @@
         </figure>
       </div>
     </div>
+    </div>
+  </section>
+  <section id="workspace-archive" aria-labelledby="workspace-archive-title" hidden>
+    <button class="link back-link" data-page="experiences">← See AI do the work</button>
+    <h1 id="workspace-archive-title" tabindex="-1">Practice workspaces.</h1>
     <div class="builder-context" id="workspaces">
       <h2>What would you build?</h2>
       <div class="workspace-index builder-types" role="group" aria-label="Choose a profession">
@@ -229,7 +282,7 @@
     </div>
   </section>
   <section id="case-chronology" class="example-case" aria-labelledby="case-chronology-title" hidden>
-    <button class="link back-link" data-page="experiences" data-return-to="workspace-law">← Workspaces</button>
+    <button class="link back-link" data-page="workspace-archive" data-return-to="workspace-law">← Workspaces</button>
     <div class="builder-spread case-spread">
       <div class="builder-intro">
         <p class="workspace-label">Paralegal &amp; lawyer · Guided simulation</p>
@@ -275,7 +328,7 @@
     </details>
   </section>
   <section id="case-referrals" class="example-case" aria-labelledby="case-referrals-title" hidden>
-    <button class="link back-link" data-page="experiences" data-return-to="workspace-medicine">← Workspaces</button>
+    <button class="link back-link" data-page="workspace-archive" data-return-to="workspace-medicine">← Workspaces</button>
     <div class="builder-spread case-spread">
       <div class="builder-intro">
         <p class="workspace-label">Physician · Guided simulation</p>
@@ -335,19 +388,6 @@
     </div>
     <p class="quiet">Prepared example · No email sent</p>
   </section>
-  <section id="apps" class="wide" aria-labelledby="apps-title" hidden>
-    <button class="link back-link" data-page="home">← Home</button>
-    <h1 id="apps-title" tabindex="-1">Working applications.</h1>
-    <div class="artifact-row">
-      <button class="link" id="apps-lesson">Nuevo Flow →</button>
-      <p>Build the same argument in Spanish and Vietnamese.</p>
-    </div>
-    <div class="artifact-row">
-      <button class="link" data-page="aware">Aware Presence →</button>
-      <p>Guided practice for attention and awareness.</p>
-    </div>
-    <button class="link" data-page="outcomes">See the documented outcomes →</button>
-  </section>
   <section id="evidence" aria-labelledby="published-curve-title" hidden>
     <button class="link back-link" data-page="home">← Home</button>
 <figure class="ia-trajectory" aria-labelledby="published-curve-title">
@@ -394,7 +434,7 @@
     <p><button class="link" data-page="models">Explore the model evidence →</button></p>
   </section>
   <section id="build" aria-labelledby="build-title" hidden>
-    <button class="link back-link" data-page="apps">← Working applications</button>
+    <button class="link back-link" data-page="experiences">← See AI do the work</button>
     <p class="eyeline">Nuevo Flow · B1</p>
     <h1 id="build-title" tabindex="-1">Build an argument.</h1>
     <p class="anchor">I think public transport should improve because many people depend on it.</p>
@@ -551,7 +591,7 @@
 
   </section>
   <section id="aware" class="wide reading-panel" aria-labelledby="aware-title" hidden>
-    <button class="link back-link" data-page="apps">← Working applications</button>
+    <button class="link back-link" data-page="experiences">← See AI do the work</button>
     <h1 id="aware-title" tabindex="-1">Peaceful breathing.</h1>
 
     <p class="anchor">One round. Four seconds in, eight seconds out.</p>
@@ -567,8 +607,7 @@
     <h1 id="index-title" tabindex="-1">Index</h1>
     <ul class="index-list">
       <li><button data-page="home">Home →</button></li>
-      <li><button data-page="experiences">Experiences →</button></li>
-      <li><button data-page="apps">Working applications →</button></li>
+      <li><button data-page="experiences">See AI do the work →</button></li>
       <li><button data-page="evidence">The accelerating curve →</button></li>
       <li><button class="link" data-page="book">Living Book →</button></li>
       <li><a href="https://intelligenceamplification.github.io/intelligence/">IAM Intelligence ↗</a></li>
@@ -595,7 +634,7 @@ const builds = { es: [], vi: [] };
 const finished = new Set();
 let language = 'es';
 let replayLanguage = 'es';
-const pages = ['home', 'experiences', 'case-chronology', 'case-referrals', 'handoff', 'apps', 'evidence', 'build', 'compare', 'replay', 'index', 'book', 'work', 'about', 'contact', 'framework', 'outcomes', 'models', 'examples', 'aware'];
+const pages = ['home', 'experiences', 'case-chronology', 'case-referrals', 'handoff', 'workspace-archive', 'evidence', 'build', 'compare', 'replay', 'index', 'book', 'work', 'about', 'contact', 'framework', 'outcomes', 'models', 'examples', 'aware'];
 let view = 'home';
 let beforeIndex = 'home';
 let timer;
@@ -605,8 +644,8 @@ const selected = () => builds[language];
 const correct = () => selected().length === model().blocks.length && selected().every((block, position) => block === position);
 const routeAliases = new Map(Object.entries({
   'visit-opening': 'experiences', 'visit-takeaway': 'experiences',
-  question: 'experiences', test: 'experiences', 'test-note': 'experiences', 'practice': 'apps',
-  'visit-apps': 'apps', 'visit-listening-title': 'build', 'visit-breathe-title': 'aware',
+  question: 'experiences', test: 'experiences', 'test-note': 'experiences', 'practice': 'experiences',
+  'visit-apps': 'experiences', apps: 'experiences', workspaces: 'workspace-archive', 'visit-listening-title': 'build', 'visit-breathe-title': 'aware',
   'capability-explorer': 'examples', 'experience': 'examples', 'language-xray': 'examples',
   'capability-backdrop': 'evidence', 'trajectory-title': 'evidence',
   'documented-outcomes': 'outcomes', 'framework-title': 'framework',
@@ -718,9 +757,7 @@ bind('index-toggle', () => {
 });
 bind('home-link', () => show('home'));
 bind('home-experience', () => show('experiences'));
-bind('home-apps', () => show('apps'));
 bind('home-evidence', () => show('evidence'));
-bind('apps-lesson', () => show('build'));
 for (const button of document.querySelectorAll('[data-page]')) {
   button.addEventListener('click', event => {event.preventDefault(); show(button.dataset.page);});
 }
