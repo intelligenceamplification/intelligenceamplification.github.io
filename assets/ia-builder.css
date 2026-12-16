@@ -99,7 +99,7 @@ main:has(.example-case:not([hidden])) {max-width:94rem;padding-top:clamp(1.7rem,
 .showcase-expression-row mark {color:var(--ray-ink);background:var(--ray-mark);padding:0 .12em;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .showcase-expression-row strong {color:var(--ray-ink)}
 .ray-en {--ray-rule:#5277a4;--ray-bg:#eef4fb;--ray-mark:#dce9f8;--ray-ink:#24446f}
-.ray-es {--ray-rule:#a65a4b;--ray-bg:#faf0eb;--ray-mark:#f2dcd2;--ray-ink:#71362a}
+.ray-es {--ray-rule:#ad840d;--ray-bg:#fff8df;--ray-mark:#fbe59b;--ray-ink:#5e470a}
 .ray-vi {--ray-rule:#4c8372;--ray-bg:#edf5ef;--ray-mark:#d8ebe0;--ray-ink:#285d4e}
 @media(max-width:760px) {.showcase-expression {order:0}.showcase-expression-head {align-items:flex-start}.showcase-expression-level {font-size:.72rem}}
 @media(max-width:370px) {.showcase-expression-head {flex-wrap:wrap}}
