@@ -22,9 +22,9 @@
 <meta name="twitter:image" content="https://intelligenceamplification.github.io/assets/og-v2.png">
 <link rel="stylesheet" href="assets/release-1/explorer-D9feSOGG.css">
 <link rel="stylesheet" href="assets/ia-redesign.css?v=agent-work-grounded">
-<link rel="stylesheet" href="assets/ia-builder.css?v=workspaces">
+<link rel="stylesheet" href="assets/ia-builder.css?v=closing-a-story">
 <script defer src="assets/release-1/explorer-Y6v3qbcN.js"></script>
-<script defer src="assets/ia-redesign.js?v=workspaces"></script>
+<script defer src="assets/ia-redesign.js?v=editorial-showcase"></script>
 <script defer src="assets/ia-builder.js?v=workspaces"></script>
 <style id="design">
   :root{color-scheme:light;--paper:#f6f7f9;--ink:#161c24;--muted:#4e5a67;--blue:#264964;--rule:#bbc5ce;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,sans-serif}
@@ -91,7 +91,7 @@
   .home-hero img{width:100%;height:auto;min-width:0;mix-blend-mode:multiply}
   .home-hero .anchor{max-width:33ch}
   .home-hero .actions{margin-top:1.9rem}
-  .home-doors{list-style:none;margin:2.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,3vw,2.55rem)}
+  .home-doors{list-style:none;margin:2.8rem 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1rem,3vw,2.55rem)}
   .home-doors :is(a,button),.artifact-row :is(a,button){font-family:var(--serif);font-size:clamp(1.13rem,2vw,1.4rem);text-align:left}
   .home-doors button{padding:0}
   .home-doors small,.artifact-row p{display:block;color:var(--muted);font-size:.88rem;margin:.4rem 0 0}
@@ -144,14 +144,13 @@
         <h1 id="home-title" tabindex="-1">Amplify your<br>intelligence.</h1>
         <p class="anchor">What can you do with AI that you couldn’t do before?</p>
         <div class="actions">
-          <button class="solid" id="home-experience">Explore an experience →</button>
+          <button class="solid" id="home-experience">See AI do the work →</button>
         </div>
       </div>
       <img src="assets/hero-lens-engraved.png" width="1448" height="1086" alt="Transparent optical form bearing the letters IA">
     </div>
     <nav aria-label="Explore Intelligence Amplification">
       <ul class="home-doors">
-        <li class="pane"><button class="link" id="home-apps">Working applications →</button><small>Aware Presence and Nuevo Flow</small></li>
         <li class="pane"><button class="link" id="home-evidence">The accelerating curve →</button><small>Evidence and methods</small></li>
         <li class="pane"><button class="link" data-page="book">Living Book →</button><small>Desmond Wood’s evolving public text</small></li>
       </ul>
@@ -159,12 +158,61 @@
   </section>
   <section id="experiences" aria-labelledby="experiences-title" hidden>
     <button class="link back-link" data-page="home">← Home</button>
+    <div class="builder-intro showcase-intro">
+      <h1 id="experiences-title" tabindex="-1">See AI do <span>the work.</span></h1>
+      <p class="anchor">I built these with AI agents. Open them and try the work for yourself.</p>
+    </div>
+    <div class="showcase-artifacts">
+      <article class="showcase-artifact">
+        <img src="assets/showcase/aware-presence-dusk.jpg" width="1120" height="630" alt="Aware Presence Practice Space at dusk, with breathing and attentive living options">
+        <div class="showcase-caption">
+          <p class="showcase-kicker">Mind training</p>
+          <h2>Aware Presence</h2>
+          <p>Try a guided breathing practice or explore The Living Circle.</p>
+          <p>I turned my contemplative teaching into a guided practice people can use on the web and iPhone.</p>
+          <a class="showcase-action" href="https://aware-presence.vercel.app/" target="_blank" rel="noopener">Open Aware Presence ↗</a>
+        </div>
+      </article>
+      <article class="showcase-artifact">
+        <figure class="showcase-expression" aria-labelledby="showcase-expression-title">
+          <figcaption class="showcase-expression-head">
+            <div><p class="showcase-kicker">Expression X-Ray</p><h3 id="showcase-expression-title">Closing a story</h3></div>
+            <span class="showcase-expression-level">B1 · Lesson excerpt</span>
+          </figcaption>
+          <div class="showcase-expression-rows">
+            <section class="showcase-expression-row ray-en" aria-labelledby="ray-en-label">
+              <h4 id="ray-en-label">English <small>Meaning anchor</small></h4>
+              <p lang="en">In the end, we understood that <mark>the delay had saved us from</mark> a bigger problem.</p>
+              <p class="ray-note"><strong>Had saved</strong> puts the benefit of the delay before the moment we realized it.</p>
+            </section>
+            <section class="showcase-expression-row ray-es" aria-labelledby="ray-es-label">
+              <h4 id="ray-es-label">Spanish</h4>
+              <p lang="es">Al final entendimos que <mark>el retraso nos había evitado</mark> un problema mayor.</p>
+              <p class="ray-note"><strong lang="es">Nos</strong> tells us who was spared the problem; <strong lang="es">había evitado</strong> puts it before the realization.</p>
+            </section>
+            <section class="showcase-expression-row ray-vi" aria-labelledby="ray-vi-label">
+              <h4 id="ray-vi-label">Vietnamese</h4>
+              <p lang="vi">Cuối cùng chúng tôi hiểu rằng <mark>sự chậm trễ đã giúp mình tránh được</mark> một vấn đề lớn hơn.</p>
+              <p class="ray-note"><strong lang="vi">Đã</strong> marks the past. <strong lang="vi">Giúp mình tránh được</strong> expresses “helped us avoid” the problem.</p>
+            </section>
+          </div>
+        </figure>
+        <div class="showcase-caption">
+          <p class="showcase-kicker">Language stacking · Expression X-Ray</p>
+          <h2>Nuevo Flow</h2>
+          <p>One thought, three ways to build it. Expression X-Ray compares how Spanish and Vietnamese tell the same story, with English as the meaning anchor.</p>
+          <p>Follow the highlighted phrase to see how each language puts the delay before the moment of realization.</p>
+          <a class="showcase-action" href="https://linguathread.vercel.app/" target="_blank" rel="noopener">Open Nuevo Flow ↗</a>
+        </div>
+      </article>
+    </div>
+    <div class="builder-context showcase-studio">
     <div class="builder-spread">
       <div class="builder-intro">
-        <h1 id="experiences-title" tabindex="-1">See AI do <span>the work.</span></h1>
-        <p class="anchor">A California painter knows his craft. In plain language, he can ask an AI agent to build the website and tools his studio needs.</p>
+        <h2 class="showcase-studio-title">Coast &amp; Canvas</h2>
+        <p class="anchor">A working portfolio and commission calculator for a fictional artist’s studio.</p>
         <blockquote class="builder-brief">“Build a site for my work and an app that turns materials, time, and framing into a quote I can share.”</blockquote>
-        <p class="builder-credit">Coast &amp; Canvas is a fictional studio. Both products were built with Codex from the brief.</p>
+        <p class="builder-credit">Both tools were built with Codex from the same brief.</p>
       </div>
       <div class="builder-output">
         <div class="builder-types" role="group" aria-label="Choose a working product">
@@ -181,6 +229,11 @@
         </figure>
       </div>
     </div>
+    </div>
+  </section>
+  <section id="workspace-archive" aria-labelledby="workspace-archive-title" hidden>
+    <button class="link back-link" data-page="experiences">← See AI do the work</button>
+    <h1 id="workspace-archive-title" tabindex="-1">Practice workspaces.</h1>
     <div class="builder-context" id="workspaces">
       <h2>What would you build?</h2>
       <div class="workspace-index builder-types" role="group" aria-label="Choose a profession">
@@ -229,7 +282,7 @@
     </div>
   </section>
   <section id="case-chronology" class="example-case" aria-labelledby="case-chronology-title" hidden>
-    <button class="link back-link" data-page="experiences" data-return-to="workspace-law">← Workspaces</button>
+    <button class="link back-link" data-page="workspace-archive" data-return-to="workspace-law">← Workspaces</button>
     <div class="builder-spread case-spread">
       <div class="builder-intro">
         <p class="workspace-label">Paralegal &amp; lawyer · Guided simulation</p>
@@ -275,7 +328,7 @@
     </details>
   </section>
   <section id="case-referrals" class="example-case" aria-labelledby="case-referrals-title" hidden>
-    <button class="link back-link" data-page="experiences" data-return-to="workspace-medicine">← Workspaces</button>
+    <button class="link back-link" data-page="workspace-archive" data-return-to="workspace-medicine">← Workspaces</button>
     <div class="builder-spread case-spread">
       <div class="builder-intro">
         <p class="workspace-label">Physician · Guided simulation</p>
@@ -335,19 +388,6 @@
     </div>
     <p class="quiet">Prepared example · No email sent</p>
   </section>
-  <section id="apps" class="wide" aria-labelledby="apps-title" hidden>
-    <button class="link back-link" data-page="home">← Home</button>
-    <h1 id="apps-title" tabindex="-1">Working applications.</h1>
-    <div class="artifact-row">
-      <button class="link" id="apps-lesson">Nuevo Flow →</button>
-      <p>Build the same argument in Spanish and Vietnamese.</p>
-    </div>
-    <div class="artifact-row">
-      <button class="link" data-page="aware">Aware Presence →</button>
-      <p>Guided practice for attention and awareness.</p>
-    </div>
-    <button class="link" data-page="outcomes">See the documented outcomes →</button>
-  </section>
   <section id="evidence" aria-labelledby="published-curve-title" hidden>
     <button class="link back-link" data-page="home">← Home</button>
 <figure class="ia-trajectory" aria-labelledby="published-curve-title">
@@ -394,7 +434,7 @@
     <p><button class="link" data-page="models">Explore the model evidence →</button></p>
   </section>
   <section id="build" aria-labelledby="build-title" hidden>
-    <button class="link back-link" data-page="apps">← Working applications</button>
+    <button class="link back-link" data-page="experiences">← See AI do the work</button>
     <p class="eyeline">Nuevo Flow · B1</p>
     <h1 id="build-title" tabindex="-1">Build an argument.</h1>
     <p class="anchor">I think public transport should improve because many people depend on it.</p>
@@ -407,7 +447,6 @@
           <select id="speed"><option value="1">Normal</option><option value=".75">Slow</option></select>
         </details>
         <details id="model"><summary>Show the written model</summary><p id="model-text"></p></details>
-        <p><a href="https://linguathread.vercel.app/">Open Nuevo Flow ↗</a></p>
       </aside>
       <section class="pane" aria-labelledby="exercise-title">
         <h2 id="exercise-title">Put the parts in order.</h2>
@@ -442,7 +481,7 @@
       <section><h2>Make the recommendation</h2><p lang="es">el transporte público debería mejorar</p><p lang="vi">giao thông công cộng nên được cải thiện</p><small>Spanish uses “should improve.” Vietnamese uses “should be improved.”</small></section>
       <section><h2>Give a reason</h2><p lang="es">porque muchas personas dependen de él</p><p lang="vi">vì nhiều người phụ thuộc vào nó</p><small><span lang="es">Porque</span> and <span lang="vi">vì</span> both introduce the reason.</small></section>
     </div>
-    <div class="actions"><button class="solid" id="replay-open">Preview the replay →</button><a href="https://linguathread.vercel.app/">Open Nuevo Flow ↗</a></div>
+    <div class="actions"><button class="solid" id="replay-open">Preview the replay →</button></div>
   </section>
   <section class="wide" id="replay" aria-labelledby="replay-title" hidden>
     <button class="link" id="compare-back">← Back to the comparison</button>
@@ -493,8 +532,8 @@
     <h1 id="about-title" tabindex="-1">Desmond Wood.</h1>
 
     <div class="about-lead"><img src="assets/desmond-wood-professional.png" width="104" height="104" alt="Desmond Wood"><p>Certified AI-Native Builder | Consultant. Author. Speaker | Polyglot | Meditative/Mindful Living Expert |</p></div>
-    <div class="reading-copy"><p>Desmond Wood is a former Buddhist monk, contemplative teacher, writer, and AI-native builder based in Carmel, Indiana. His work brings disciplined contemplative training into direct conversation with emerging technology: how to strengthen attention, exercise judgment, and expand what people can accomplish with AI.</p><p>Ordained in the Trúc Lâm Thiền tradition in 2019 and later fully ordained in the Theravāda tradition, he concluded monastic life in December 2024. His technical education includes Agents and Workflows through OpenAI Academy, AI Fluency: Framework &amp; Foundations through Anthropic Education, Google Prompting Essentials, and IBM coursework in software, programming, and databases.</p><p>He puts that training into practice through Aware Presence, Nuevo Flow, and the interactive Reader Experience for IAM Intelligence (Intelligence Amplification Mastery). He explores how increasingly capable tools can serve clearer thinking, useful work, and greater economic agency. His approach joins hands-on building with the contemplative concern for how people live, work, and relate to one another.</p><div class="selected-credentials" id="credentials"><h3>Selected technical credentials</h3><ul><li><a href="https://academy.openai.com/public/certificate/m8vocoef69">Agents and Workflows</a><span>OpenAI Academy</span></li><li><a href="https://verify.skilljar.com/c/ftn2hmuruzs6">AI Fluency: Framework &amp; Foundations</a><span>Anthropic Education</span></li><li><a href="https://www.credly.com/badges/8130cb31-dafd-4f0f-94f5-661b90f95ff8/linked_in_profile">Google Prompting Essentials</a><span>Developed by Google · credential issued by Coursera</span></li><li><a href="https://www.coursera.org/account/accomplishments/verify/11I1Y2C05S19">Introduction to Software, Programming, and Databases</a><span>IBM · completed through Coursera</span></li></ul><p><a href="https://www.linkedin.com/in/desmondwood/details/certifications/">View the full certification list on LinkedIn</a></p></div></div>
-    <details class="reading-choice"><summary>From Desmond</summary><div class="reading-copy"><p>My work connects contemplative practice with building tools for language and learning. In Aware Presence, I start with attention. In Nuevo Flow, I start with meaning. Across both, I’m asking how a tool can help us notice more and use our own judgment.</p></div></details>
+    <div class="reading-copy"><p>Desmond Wood is a former Buddhist monk, contemplative teacher, writer, and AI-native builder based in Carmel, Indiana. His work brings disciplined contemplative training into direct conversation with emerging technology: how to strengthen attention, exercise judgment, and expand what people can accomplish with AI.</p><p>Ordained in the Trúc Lâm Thiền tradition in 2019 and later fully ordained in the Theravāda tradition, he concluded monastic life in December 2024. His technical education includes Agents and Workflows through OpenAI Academy, AI Fluency: Framework &amp; Foundations through Anthropic Education, Google Prompting Essentials, and IBM coursework in software, programming, and databases.</p><p>He explores how increasingly capable tools can serve clearer thinking, useful work, and greater economic agency. His approach joins hands-on building with the contemplative concern for how people live, work, and relate to one another.</p><div class="selected-credentials" id="credentials"><h3>Selected technical credentials</h3><ul><li><a href="https://academy.openai.com/public/certificate/m8vocoef69">Agents and Workflows</a><span>OpenAI Academy</span></li><li><a href="https://verify.skilljar.com/c/ftn2hmuruzs6">AI Fluency: Framework &amp; Foundations</a><span>Anthropic Education</span></li><li><a href="https://www.credly.com/badges/8130cb31-dafd-4f0f-94f5-661b90f95ff8/linked_in_profile">Google Prompting Essentials</a><span>Developed by Google · credential issued by Coursera</span></li><li><a href="https://www.coursera.org/account/accomplishments/verify/11I1Y2C05S19">Introduction to Software, Programming, and Databases</a><span>IBM · completed through Coursera</span></li></ul><p><a href="https://www.linkedin.com/in/desmondwood/details/certifications/">View the full certification list on LinkedIn</a></p></div></div>
+    <details class="reading-choice"><summary>From Desmond</summary><div class="reading-copy"><p>My work connects contemplative practice with building tools for language and learning. In contemplative practice, I start with attention. In language learning, I start with meaning. Across both, I’m asking how a tool can help us notice more and use our own judgment.</p></div></details>
     <div class="actions"><button class="link" data-page="work">See the work →</button><button class="link" data-page="contact">Get in touch →</button></div>
 
   </section>
@@ -522,8 +561,9 @@
     <button class="link back-link" data-page="home">← Home</button>
     <h1 id="outcomes-title" tabindex="-1">Documented outcomes.</h1>
 
-    <p>These cases document what was produced. They do not yet establish gains in income, wellbeing, or language proficiency.</p>
-    <div class="reading-list"><details class="reading-choice"><summary>Reading becomes interactive.</summary><div class="reading-copy"><dl class="outcome-metrics"><div><dt>Timed words</dt><dd>1,730</dd></div><div><dt>Narration</dt><dd>12:33</dd></div></dl><p>Desmond directed an agent-assisted build that connects readable text, audio, synchronized highlighting, and word-level navigation in the browser.</p><p class="measurement-note">Measured from the published Issue 01 timing manifest: 1,730 word intervals and 753.4 seconds of narration. This documents the delivered experience, not a controlled measure of AI productivity.</p><a class="text-link" href="https://intelligenceamplification.github.io/intelligence/">Try the Reader Experience</a><details><summary>Economic context and measurement</summary><p>A comparable high-quality application would ordinarily require thousands of dollars and months of traditional development. This comparison describes development context; it is not an itemized quote or a calculation of savings.</p><p><a href="https://clutch.co/developers/pricing">Clutch: verified software-project pricing</a> · <a href="https://arcesso.ai/services/custom-software-development/">Arcesso: published development timelines</a> · checked 1 November 2026.</p><p><a href="https://intelligenceamplification.github.io/intelligence/audio/issue-01-20261031.json">Inspect the timing manifest</a></p></details></div></details><details class="reading-choice"><summary>Contemplative teaching becomes an application.</summary><div class="reading-copy"><p class="outcome-number">1 live application</p><p>A working browser experience brings Desmond’s contemplative teaching into guided, interactive practice.</p><p class="measurement-note">The delivered application is observable. Audience size, wellbeing effects, income, and comparative development savings are not established here.</p><a class="text-link" href="https://aware-presence.vercel.app">Explore Aware Presence</a></div></details><details class="reading-choice"><summary>A learning method becomes an interactive tool.</summary><div class="reading-copy"><p class="outcome-number">3-language source example</p><p>The original identity-and-origin lesson connects English, Spanish, and Vietnamese. Its Language X-Ray engine now also supports examples on this site.</p><p class="measurement-note">This count describes the inspected source lesson, not a fluency result or the total language coverage of the application.</p><a class="text-link" href="https://linguathread.vercel.app">Explore Nuevo Flow</a></div></details></div>
+    <p>These measurements document the Reader Experience. They do not establish gains in income or productivity.</p>
+    <div class="reading-list"><details class="reading-choice"><summary>Reading becomes interactive.</summary><div class="reading-copy"><dl class="outcome-metrics"><div><dt>Timed words</dt><dd>1,730</dd></div><div><dt>Narration</dt><dd>12:33</dd></div></dl><p>Desmond directed an agent-assisted build that connects readable text, audio, synchronized highlighting, and word-level navigation in the browser.</p><p class="measurement-note">Measured from the published Issue 01 timing manifest: 1,730 word intervals and 753.4 seconds of narration. This documents the delivered experience, not a controlled measure of AI productivity.</p><a class="text-link" href="https://intelligenceamplification.github.io/intelligence/">Try the Reader Experience</a><details><summary>Economic context and measurement</summary><p>A comparable high-quality application would ordinarily require thousands of dollars and months of traditional development. This comparison describes development context; it is not an itemized quote or a calculation of savings.</p><p><a href="https://clutch.co/developers/pricing">Clutch: verified software-project pricing</a> · <a href="https://arcesso.ai/services/custom-software-development/">Arcesso: published development timelines</a> · checked 1 November 2026.</p><p><a href="https://intelligenceamplification.github.io/intelligence/audio/issue-01-20261031.json">Inspect the timing manifest</a></p></details></div></details></div>
+    <button class="link" data-page="experiences">See the apps in action →</button>
     <p class="measurement-note">The current read-along, Issue 02, has 2,288 timed word intervals and 17:05 of narration. <a href="https://intelligenceamplification.github.io/intelligence/audio/issue-02-20261106.json">Inspect the Issue 02 timing manifest</a>.</p>
 
   </section>
@@ -551,7 +591,7 @@
 
   </section>
   <section id="aware" class="wide reading-panel" aria-labelledby="aware-title" hidden>
-    <button class="link back-link" data-page="apps">← Working applications</button>
+    <button class="link back-link" data-page="experiences">← See AI do the work</button>
     <h1 id="aware-title" tabindex="-1">Peaceful breathing.</h1>
 
     <p class="anchor">One round. Four seconds in, eight seconds out.</p>
@@ -559,7 +599,6 @@
     <div class="actions">
       <button class="solid" id="breath-start">Begin</button>
       <button class="link" id="breath-stop" hidden>End</button>
-      <a href="https://aware-presence.vercel.app/">Open Aware Presence ↗</a>
     </div>
 
   </section>
@@ -567,8 +606,7 @@
     <h1 id="index-title" tabindex="-1">Index</h1>
     <ul class="index-list">
       <li><button data-page="home">Home →</button></li>
-      <li><button data-page="experiences">Experiences →</button></li>
-      <li><button data-page="apps">Working applications →</button></li>
+      <li><button data-page="experiences">See AI do the work →</button></li>
       <li><button data-page="evidence">The accelerating curve →</button></li>
       <li><button class="link" data-page="book">Living Book →</button></li>
       <li><a href="https://intelligenceamplification.github.io/intelligence/">IAM Intelligence ↗</a></li>
@@ -595,7 +633,7 @@ const builds = { es: [], vi: [] };
 const finished = new Set();
 let language = 'es';
 let replayLanguage = 'es';
-const pages = ['home', 'experiences', 'case-chronology', 'case-referrals', 'handoff', 'apps', 'evidence', 'build', 'compare', 'replay', 'index', 'book', 'work', 'about', 'contact', 'framework', 'outcomes', 'models', 'examples', 'aware'];
+const pages = ['home', 'experiences', 'case-chronology', 'case-referrals', 'handoff', 'workspace-archive', 'evidence', 'build', 'compare', 'replay', 'index', 'book', 'work', 'about', 'contact', 'framework', 'outcomes', 'models', 'examples', 'aware'];
 let view = 'home';
 let beforeIndex = 'home';
 let timer;
@@ -605,8 +643,8 @@ const selected = () => builds[language];
 const correct = () => selected().length === model().blocks.length && selected().every((block, position) => block === position);
 const routeAliases = new Map(Object.entries({
   'visit-opening': 'experiences', 'visit-takeaway': 'experiences',
-  question: 'experiences', test: 'experiences', 'test-note': 'experiences', 'practice': 'apps',
-  'visit-apps': 'apps', 'visit-listening-title': 'build', 'visit-breathe-title': 'aware',
+  question: 'experiences', test: 'experiences', 'test-note': 'experiences', 'practice': 'experiences',
+  'visit-apps': 'experiences', apps: 'experiences', workspaces: 'workspace-archive', 'visit-listening-title': 'build', 'visit-breathe-title': 'aware',
   'capability-explorer': 'examples', 'experience': 'examples', 'language-xray': 'examples',
   'capability-backdrop': 'evidence', 'trajectory-title': 'evidence',
   'documented-outcomes': 'outcomes', 'framework-title': 'framework',
@@ -718,9 +756,7 @@ bind('index-toggle', () => {
 });
 bind('home-link', () => show('home'));
 bind('home-experience', () => show('experiences'));
-bind('home-apps', () => show('apps'));
 bind('home-evidence', () => show('evidence'));
-bind('apps-lesson', () => show('build'));
 for (const button of document.querySelectorAll('[data-page]')) {
   button.addEventListener('click', event => {event.preventDefault(); show(button.dataset.page);});
 }
