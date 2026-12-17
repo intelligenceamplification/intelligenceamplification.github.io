@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://intelligenceamplification.github.io/assets/og-v2.png">
 <link rel="stylesheet" href="assets/release-1/explorer-D9feSOGG.css">
 <link rel="stylesheet" href="assets/ia-redesign.css?v=agent-work-grounded">
-<link rel="stylesheet" href="assets/ia-builder.css?v=closing-a-story-yellow">
+<link rel="stylesheet" href="assets/ia-builder.css?v=sound-glass-image-first">
 <script defer src="assets/release-1/explorer-Y6v3qbcN.js"></script>
 <script defer src="assets/ia-redesign.js?v=editorial-showcase"></script>
 <script defer src="assets/ia-builder.js?v=workspaces"></script>
@@ -132,7 +132,7 @@
 </style>
 </head>
 <body>
-<header><p><button type="button" class="identity" id="home-link"><strong>IA</strong> Intelligence Amplification</button></p><button type="button" class="link" id="index-toggle" aria-controls="index" aria-expanded="false">Index</button></header>
+<header><p><button type="button" class="identity" id="home-link"><strong>IA</strong> Intelligence Amplification</button></p><button type="button" class="link" id="index-toggle" aria-controls="index" aria-expanded="false">Menu</button></header>
 <main>
   <section id="home" aria-labelledby="home-title">
     <button class="home-byline" data-page="about" aria-label="About Desmond Wood">
@@ -174,11 +174,8 @@
         </div>
       </article>
       <article class="showcase-artifact">
-        <figure class="showcase-expression" aria-labelledby="showcase-expression-title">
-          <figcaption class="showcase-expression-head">
-            <div><p class="showcase-kicker">Expression X-Ray</p><h3 id="showcase-expression-title">Closing a story</h3></div>
-            <span class="showcase-expression-level">B1 · Lesson excerpt</span>
-          </figcaption>
+        <figure class="showcase-expression showcase-sound-glass" aria-label="Expression X-Ray: Closing a story">
+          <img class="sound-glass-art" src="assets/showcase/nuevo-flow-sound-glass.svg" width="1400" height="700" alt="Three translucent glass layers show the sound patterns of the English, Spanish, and Vietnamese lesson recordings." decoding="async">
           <div class="showcase-expression-rows">
             <section class="showcase-expression-row ray-en" aria-labelledby="ray-en-label">
               <h4 id="ray-en-label">English <small>Meaning anchor</small></h4>
@@ -208,25 +205,25 @@
     </div>
     <div class="builder-context showcase-studio">
     <div class="builder-spread">
-      <div class="builder-intro">
-        <h2 class="showcase-studio-title">Coast &amp; Canvas</h2>
-        <p class="anchor">A working portfolio and commission calculator for a fictional artist’s studio.</p>
-        <blockquote class="builder-brief">“Build a site for my work and an app that turns materials, time, and framing into a quote I can share.”</blockquote>
-        <p class="builder-credit">Both tools were built with Codex from the same brief.</p>
-      </div>
       <div class="builder-output">
         <div class="builder-types" role="group" aria-label="Choose a working product">
           <button type="button" data-builder-type="portfolio" aria-controls="builder-portfolio" aria-pressed="true">Portfolio website</button>
           <button type="button" data-builder-type="quote" aria-controls="builder-quote" aria-pressed="false">Commission app</button>
         </div>
         <figure class="builder-preview" id="builder-portfolio">
-          <iframe src="builds/canvas-studio/portfolio.html" title="Working artist portfolio website"></iframe>
+          <iframe src="builds/canvas-studio/portfolio.html?layout=image-first" title="Working artist portfolio website"></iframe>
           <figcaption><span>Explore the work and prepare a commission inquiry.</span><a href="builds/canvas-studio/portfolio.html" target="_blank" rel="noopener">Open the website ↗</a></figcaption>
         </figure>
         <figure class="builder-preview" id="builder-quote" hidden>
           <iframe src="builds/canvas-studio/quote.html" title="Working commission quote app"></iframe>
           <figcaption><span>Change a rate or add a line. The quote updates as you work.</span><a href="builds/canvas-studio/quote.html" target="_blank" rel="noopener">Open the app ↗</a></figcaption>
         </figure>
+      </div>
+      <div class="builder-intro">
+        <h2 class="showcase-studio-title">Coast &amp; Canvas</h2>
+        <p class="anchor">A working portfolio and commission calculator for a fictional artist’s studio.</p>
+        <blockquote class="builder-brief">“Build a site for my work and an app that turns materials, time, and framing into a quote I can share.”</blockquote>
+        <p class="builder-credit">Both tools were built with Codex from the same brief.</p>
       </div>
     </div>
     </div>
@@ -603,7 +600,7 @@
 
   </section>
   <nav class="wide" id="index" aria-labelledby="index-title" hidden>
-    <h1 id="index-title" tabindex="-1">Index</h1>
+    <h1 id="index-title" tabindex="-1">Menu</h1>
     <ul class="index-list">
       <li><button data-page="home">Home →</button></li>
       <li><button data-page="experiences">See AI do the work →</button></li>
@@ -679,7 +676,7 @@ function show(page, updateUrl = true) {
   if (page !== 'build') audio.pause();
   for (const id of pages) pick(id).hidden = id !== page;
   view = page;
-  pick('index-toggle').textContent = page === 'index' ? 'Close index' : 'Index';
+  pick('index-toggle').textContent = page === 'index' ? 'Close menu' : 'Menu';
   pick('index-toggle').setAttribute('aria-expanded', String(page === 'index'));
   const chapterTitle = page === 'book' && document.querySelector('[data-book-chapter]:not([hidden]) h2');
   const heading = chapterTitle || pick(page === 'evidence' ? 'published-curve-title' : page + '-title');

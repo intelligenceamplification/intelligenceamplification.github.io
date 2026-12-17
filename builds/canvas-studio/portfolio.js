@@ -1,4 +1,9 @@
 (() => {
+  if (new URLSearchParams(location.search).get('layout') === 'image-first') {
+    const intro = document.querySelector('.portfolio-intro');
+    intro.before(document.querySelector('.portfolio-art'));
+  }
+
   const form = document.getElementById('inquiry');
   const result = document.getElementById('inquiry-result');
   const draft = document.getElementById('inquiry-draft');
