@@ -1,0 +1,12 @@
+/* One Breath: scope playback styling to the Nuevo Flow showcase. */
+.showcase-one-breath .wind{position:relative}
+.showcase-one-breath .wind>.sound-glass-art{display:block;width:100%;height:auto;aspect-ratio:2/1}
+.showcase-one-breath .play{position:absolute;bottom:clamp(.45rem,1.6vw,1rem);left:clamp(.45rem,1.6vw,1rem);min-height:44px;display:flex;align-items:center;gap:.4em;padding:.4em .8em;border:1px solid #8c9eaa;border-radius:100px;background:#f8fbfdeb;color:#1c3040;font:600 .9rem system-ui;cursor:pointer}
+.showcase-one-breath .play[hidden]{display:none}
+.showcase-one-breath .play:focus-visible{outline:3px solid #214bc1;outline-offset:3px}
+.showcase-one-breath .pulse{position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(ellipse 22% 22% at var(--x,0%) var(--y,51%),var(--shade,#778aff),transparent);mix-blend-mode:multiply}
+.showcase-one-breath .showcase-expression-row{transition:background 180ms ease}
+.showcase-one-breath .ray-en[data-active]{background:#edf3ff}
+.showcase-one-breath .ray-es[data-active]{background:#fff7db}
+.showcase-one-breath .ray-vi[data-active]{background:#eaf5ec}
+@media(prefers-reduced-motion:reduce){.showcase-one-breath .pulse{display:none}.showcase-one-breath .showcase-expression-row{transition:none}}
