@@ -846,40 +846,50 @@ switchLanguage(language);
 <dialog id="storyFilm" aria-labelledby="storyTitle">
 <div class="bar"><span id="storyTitle">Desmond Wood · My story</span><button id="dismiss" aria-label="Close video" autofocus>×</button></div>
 <video controls playsinline preload="metadata" poster="desmond-wood-story.jpg" aria-label="Desmond Wood’s story"><track kind="captions" srclang="en" label="English" src="story-en.vtt"></video>
-<div id="filmHelp" hidden style="padding:14px;text-align:center"><span role="status">Playback interrupted.</span> <button id="filmRetry">Try again</button> <a href="story-mobile-v2.mp4" style="padding:8px;background:none;color:#264964;text-decoration:underline">Open video directly</a></div>
 <div class="ending" hidden><h2>What would you like to do with AI?</h2><p>Bring one thing you’d like to learn, make or do. I’ll work with you one-on-one to get started.</p>
 <a href="mailto:desmondwood@me.com?subject=One-on-one%20AI%20guidance">Email Desmond ↗</a><button id="again">Watch again</button></div></dialog>
 <script>
 (()=>{
 const q=s=>document.querySelector(s),box=q('#storyFilm'),v=box.querySelector('video'),end=box.querySelector('.ending'),link=q('#storyLaunch');
-const help=q('#filmHelp');
+
 const small='story-mobile-v2.mp4',large='desmond-wood-story.mp4';
 const mobile=matchMedia('(pointer:coarse), (max-width: 900px)').matches;
+const nativePhone=/iPhone|iPod/i.test(navigator.userAgent);
+if(nativePhone){
+ const direct=document.createElement('a');
+ direct.href=small;
+ direct.id=link.id;
+ direct.innerHTML=link.innerHTML;
+ direct.style.cssText='width:fit-content;text-decoration:none;box-sizing:border-box';
+ link.replaceWith(direct);
+ function nativeStory(){
+  if(location.hash!=='#story')return;
+  history.replaceState(null,'',location.pathname+location.search);
+  location.replace(direct.href);
+ }
+ window.addEventListener('hashchange',nativeStory);
+ nativeStory();
+ return;
+}
 let alternate=false;
 function prepare(){
  if(!v.hasAttribute('src')) v.src=mobile?small:large;
 }
 function playFilm(){
  v.play().catch(error=>{
-  if(box.open && error.name!=='AbortError' && error.name!=='NotAllowedError') help.hidden=false;
+  if(box.open && error.name!=='AbortError' && error.name!=='NotAllowedError') location.assign(small);
  });
 }
 function start(){end.hidden=true;v.hidden=false;prepare();playFilm()}
-v.addEventListener('playing',()=>help.hidden=true);
+
 v.addEventListener('error',()=>{
  if(!box.open)return;
- help.hidden=false;
  if(!alternate){
   alternate=true;
   v.src=mobile?large:small;
   playFilm();
- }
+ }else location.assign(small);
 });
-q('#filmRetry').onclick=()=>{
- alternate=true;
- v.src=small+'?retry='+Date.now();
- start();
-};
 link.onclick=()=>{box.showModal();start()};
 function openStoryLink(){
  if(location.hash==='#story' && !box.open){
@@ -893,7 +903,7 @@ openStoryLink();
 q('#dismiss').onclick=()=>box.close();
 box.onclick=e=>{if(e.target===box)box.close()};
 box.oncancel=()=>v.pause();box.onclose=()=>{v.pause();if(location.hash==='#story')history.replaceState(null,'',location.pathname+location.search);link.focus({preventScroll:true})};
-v.onended=()=>{help.hidden=true;v.hidden=true;end.hidden=false;end.querySelector('a').focus()};
+v.onended=()=>{v.hidden=true;end.hidden=false;end.querySelector('a').focus()};
 q('#again').onclick=()=>{v.currentTime=0;start();v.focus()};
 })();
 </script></body>
