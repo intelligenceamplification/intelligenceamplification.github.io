@@ -132,7 +132,23 @@
   @media(max-width:720px){.home-hero{grid-template-columns:1fr;min-height:0;gap:1rem}.home-hero img{width:min(78%,18rem);margin:auto}.home-doors{grid-template-columns:1fr;gap:1.1rem;margin-top:1.6rem}}
   @media(max-width:720px){.layout{grid-template-columns:1fr;gap:1.6rem;margin-top:2rem}h1{margin-bottom:1rem}.answer{min-height:3.8rem}.support{grid-row:2}.eyeline{margin-bottom:.55rem}}
 </style>
-</head>
+<style>
+#storyLaunch{display:flex;gap:.55rem;align-items:center;padding:0 .3rem;min-height:44px;margin-top:8px;font:500 16px system-ui;color:var(--blue);border:0;background:none}
+#storyLaunch span{font-size:.88em;opacity:.85}
+#storyLaunch:hover{text-decoration:underline}
+#storyFilm{position:fixed;inset:0;margin:auto;padding:0;width:min(94vw,1120px,150dvh);max-width:none;max-height:98dvh;border:none;border-radius:16px;background:#fff;color:#162837;box-shadow:0 24px 90px #0004}
+#storyFilm::backdrop{background:#0a1623db;backdrop-filter:blur(10px)}
+html:has(#storyFilm[open]){overflow:hidden}
+#storyFilm .bar{display:flex;align-items:center;justify-content:space-between;padding:4px 10px 4px 20px;font:500 15px system-ui}
+#storyFilm button{color:#264964;background:none;border:none;min-height:44px;font:16px system-ui}
+#storyFilm #dismiss{width:44px;font-size:28px}
+#storyFilm video{display:block;width:100%;aspect-ratio:16/9;background:white}
+#storyFilm .ending{padding:clamp(18px,5vw,70px) 20px;text-align:center}
+#storyFilm h2{font:normal clamp(30px,4vw,58px)/1.12 Georgia;margin:0 auto 20px;max-width:20ch}
+#storyFilm p{max-width:45ch;margin:0 auto 24px;font:17px/1.5 system-ui}
+#storyFilm a{display:inline-block;background:#264964;color:white;border-radius:32px;padding:13px 20px;font:16px system-ui;text-decoration:none}
+#storyFilm #again{display:block;margin:10px auto}
+</style></head>
 <body>
 <header><p><button type="button" class="identity" id="home-link"><strong>IA</strong> Intelligence Amplification</button></p><button type="button" class="link" id="index-toggle" aria-controls="index" aria-expanded="false">Menu</button></header>
 <main>
@@ -147,7 +163,7 @@
         <p class="anchor">What can you do with AI that you couldn’t do before?</p>
         <div class="actions">
           <button class="solid" id="home-experience">See AI do the work →</button>
-        </div>
+        </div><button id="storyLaunch" aria-haspopup="dialog"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" stroke="currentColor" fill="none"/><path d="M10 7.8 16 12 10 16.2Z" fill="currentColor"/></svg> Watch my story <span>· &nbsp;2:19</span></button>
       </div>
       <img src="assets/hero-lens-engraved.png" width="1448" height="1086" alt="Transparent optical form bearing the letters IA">
     </div>
@@ -827,5 +843,30 @@ bind('replay-download', () => {
 });
 switchLanguage(language);
 </script>
-</body>
+<dialog id="storyFilm" aria-labelledby="storyTitle">
+<div class="bar"><span id="storyTitle">Desmond Wood · My story</span><button id="dismiss" aria-label="Close video" autofocus>×</button></div>
+<video controls playsinline preload="none" poster="desmond-wood-story.jpg" src="desmond-wood-story.mp4"><track kind="captions" srclang="en" label="English" src="data:text/vtt;base64,V0VCVlRUCgowMDowMDowNC4zNTAgLS0+IDAwOjAwOjA3LjEwMApBSSBpcyBhYmxlIHRvIGRvIG1vcmUKCjAwOjAwOjA3LjEwMCAtLT4gMDA6MDA6MDguOTUwCnRoYW4gbW9zdCBwZW9wbGUgdGhpbmsgaXQgY2FuIGRvLgoKMDA6MDA6MDkuMjUwIC0tPiAwMDowMDoxMi4wMDAKVGhpcyBpcyBrbm93biBhcyBjYXBhYmlsaXR5IG92ZXJoYW5nLgoKMDA6MDA6MTUuMTgwIC0tPiAwMDowMDoxNy4yMDAKTGV0IG1lIHNob3cgeW91IHR3byBleGFtcGxlcwoKMDA6MDA6MTcuNDAwIC0tPiAwMDowMDoxOS4wMzAKb2Ygd2hhdCBJ4oCZdmUgYmVlbiBhYmxlIHRvIGNyZWF0ZS4KCjAwOjAwOjE5LjA0MCAtLT4gMDA6MDA6MjEuODUwCk15IGxhbmd1YWdlIGxlYXJuaW5nIGFwcCBjYWxsZWQgTnVldm8gRmxvdwoKMDA6MDA6MjEuOTAwIC0tPiAwMDowMDoyNS43MDAKYW5kIGEgbWluZCB0cmFpbmluZyBhcHAKY2FsbGVkIEF3YXJlIFByZXNlbmNlLgoKMDA6MDA6MjcuMjAwIC0tPiAwMDowMDozMC4yMDAKV2hlbiBPcGVuQUkgbGF1bmNoZWQgQ2hhdEdQVAoKMDA6MDA6MzAuMjAwIC0tPiAwMDowMDozMi43MDAKaW4gTm92ZW1iZXIgb2YgMjAyMiwKCjAwOjAwOjMyLjcwMCAtLT4gMDA6MDA6MzUuMTAwCkkgdXNlZCBpdCB2aWEgdGhlIHdlYnNpdGUuCgowMDowMDozNS4xMDAgLS0+IDAwOjAwOjM3LjU1MApBbmQgSSBpbnR1aXRlZCBpbiB0aGF0IG1vbWVudAoKMDA6MDA6MzcuNTUwIC0tPiAwMDowMDozOC4zNTAKdGhhdCB0aGlzIGlzIGl0LgoKMDA6MDA6MzguMzUwIC0tPiAwMDowMDo0MS43MDAKVGhpcyBpcyB3aGF0IEnigJl2ZSBiZWVuIHdhaXRpbmcgb24KCjAwOjAwOjQxLjcwMCAtLT4gMDA6MDA6NDMuNjAwCm15IHdob2xlIGxpZmUuCgowMDowMDo0My42MDAgLS0+IDAwOjAwOjQ2LjY1MApJbiBsYXRlIDIwMjQsIE9wZW5BSSByZWxlYXNlZAoKMDA6MDA6NDYuNjUwIC0tPiAwMDowMDo0OS43ODAKdGhlaXIgQWR2YW5jZWQgVm9pY2UgTW9kZS4KCjAwOjAwOjQ5Ljc4MCAtLT4gMDA6MDA6NTIuOTIwClRoZSBpbnRyb2R1Y3Rpb24gb2YgYWdlbnRzIGNhbWUgaW4gMjAyNS4KCjAwOjAwOjUyLjkyMCAtLT4gMDA6MDA6NTQuMDYwClRoZXkgd2VyZSBub3QgdGhhdCBnb29kLgoKMDA6MDA6NTQuMDYwIC0tPiAwMDowMDo1NS43NTAKVGhleSB3ZXJlIGdpbW1pY2t5LgoKMDA6MDA6NTUuNzUwIC0tPiAwMDowMDo1OS4wMDAKQnV0IHNvbWV0aGluZyBmdW5kYW1lbnRhbGx5IGNoYW5nZWQgaW4gMjAyNgoKMDA6MDA6NTkuMDAwIC0tPiAwMDowMTowMS4zNTAKYmVjYXVzZSBmb3IgdGhlIGZpcnN0IHRpbWUsCgowMDowMTowMS4zNTAgLS0+IDAwOjAxOjA0LjMzMApJIGFuZCBvdGhlcnMgZmVsdCBsaWtlIHdvcmtpbmcgYWxvbmdzaWRlCgowMDowMTowNC4zMzAgLS0+IDAwOjAxOjA3LjAwMApleHBlcnRzIGluIElULCBpbiBjeWJlcnNlY3VyaXR5LAoKMDA6MDE6MDcuMDAwIC0tPiAwMDowMTowOS45OTAKaW4gc29mdHdhcmUgZW5naW5lZXJpbmcgYW5kIHNvIG9uLgoKMDA6MDE6MTAuMDAwIC0tPiAwMDowMToxMy44MDAKU28gdGhlcmXigJlzIGFuIGV4cHJlc3Npb24gaW4gdGhlIEFJIGNvbW11bml0eSwKCjAwOjAxOjEzLjgwMCAtLT4gMDA6MDE6MTUuNDAwCmFuZCBpdCBnb2VzLAoKMDA6MDE6MTUuNDAwIC0tPiAwMDowMToxNi44ODAK4oCcRmVlbGluZyB0aGUgQUdJLuKAnQoKMDA6MDE6MTYuODgwIC0tPiAwMDowMToxOS40MDAKQW5kIHRvIGJlIHRvdGFsbHkgaG9uZXN0IHdpdGggeW91LAoKMDA6MDE6MTkuNDAwIC0tPiAwMDowMToyMi43ODAKSSBhbSBmZWVsaW5nIHRoZSBBR0kgcmlnaHQgYWJvdXQgbm93LgoKMDA6MDE6MjIuNzgwIC0tPiAwMDowMToyNS43MDAKVGhhdCBpcyB0byBzYXksIGEgc3lzdGVtIHRoYXQgY2FuCgowMDowMToyNS43MDAgLS0+IDAwOjAxOjI4Ljk1MApzaW11bGF0ZSwgcmVwbGljYXRlCgowMDowMToyOC45NTAgLS0+IDAwOjAxOjMxLjI1MAp0aGUgY29nbml0aXZlIGNhcGFiaWxpdGllcwoKMDA6MDE6MzEuMjUwIC0tPiAwMDowMTozNC4wMDAKb2YgYW4gYXZlcmFnZSBodW1hbiBiZWluZy4gTm90IGV4cGVydCwKCjAwOjAxOjM0LjAwMCAtLT4gMDA6MDE6MzYuNTAwCmJ1dCB3ZSBkbyBoYXZlIG1vZGVscyB0aGF0IGNhbiBkbyB0aGF0IGFscmVhZHkuCgowMDowMTozNi41MDAgLS0+IDAwOjAxOjM5LjEwMApTbyBJ4oCZbSBub3QganVzdCBmZWVsaW5nIHRoZSBBR0kuCgowMDowMTozOS4xMDAgLS0+IDAwOjAxOjQxLjE3MApJ4oCZbSBmZWVsaW5nIHdoYXQgRGFyaW8gQW1vZGVpIGNhbGxlZAoKMDA6MDE6NDEuMTcwIC0tPiAwMDowMTo0NC4wMjMKcG93ZXJmdWwgQUkgcmlnaHQgbm93LgoKMDA6MDE6NDQuMDIzIC0tPiAwMDowMTo0Ni4xMjMKQW5kIG1hbnkgcGVvcGxlIHN0aWxsIGRvbuKAmXQga25vdywKCjAwOjAxOjQ2LjEyMyAtLT4gMDA6MDE6NDkuMjAzCmFzIEkgc2FpZCBlYXJsaWVyLCB3aGF0IEFJIGlzIGN1cnJlbnRseQoKMDA6MDE6NDkuMjAzIC0tPiAwMDowMTo1Mi4wMzMKY2FwYWJsZSBvZiBkb2luZyByaWdodCBub3cuCgowMDowMTo1Mi4wMzMgLS0+IDAwOjAxOjU0LjAxMwpBbmQgdGhhdOKAmXMgd2h5IEnigJl2ZSBsYXVuY2hlZAoKMDA6MDE6NTQuMDEzIC0tPiAwMDowMTo1NS45NTMKSW50ZWxsaWdlbmNlIEFtcGxpZmljYXRpb24sCgowMDowMTo1NS45NTMgLS0+IDAwOjAxOjU4LjU5Mwp0byBoZWxwIHlvdSBhbXBsaWZ5IHlvdXIgaW50ZWxsaWdlbmNlLgoKMDA6MDE6NTguNTkzIC0tPiAwMDowMjowMS40OTMKWWVzLCBJ4oCZbSBmZWVsaW5nIHRoZSBodW1hbi1sZXZlbAoKMDA6MDI6MDEuNDkzIC0tPiAwMDowMjowNC44MTMKaW50ZWxsaWdlbmNlIGluIGRpZ2l0YWwgZm9ybSByaWdodCBub3cuCgowMDowMjowNC44MTMgLS0+IDAwOjAyOjA3LjAzMwpBbmQgSeKAmWxsIHNob3cgeW91IGhvdyB0byBmZWVsIGl0CgowMDowMjowNy4wMzMgLS0+IDAwOjAyOjA5LjA2MwphbmQgbWF4aW1pemUgaXQgYW5kIHVzZSBpdAoKMDA6MDI6MDkuMDYzIC0tPiAwMDowMjoxMC41MzMKdG8geW91ciBhZHZhbnRhZ2UgYXMgd2VsbCwKCjAwOjAyOjEwLjUzMyAtLT4gMDA6MDI6MTIuNzUzCmtlZXBpbmcgaHVtYW5zIGluIHRoZSBsb29wCgowMDowMjoxMi43NTMgLS0+IDAwOjAyOjE0LjQyMwp3aGVyZSB3ZSB0cnVseSBtYXR0ZXIuCg=="></video>
+<div class="ending" hidden><h2>What would you like to do with AI?</h2><p>Bring one thing you’d like to learn, make or do. I’ll work with you one-on-one to get started.</p>
+<a href="mailto:desmondwood@me.com?subject=One-on-one%20AI%20guidance">Email Desmond ↗</a><button id="again">Watch again</button></div></dialog>
+<script>
+(()=>{
+const q=s=>document.querySelector(s),box=q('#storyFilm'),v=box.querySelector('video'),end=box.querySelector('.ending'),link=q('#storyLaunch');
+function start(){end.hidden=true;v.hidden=false;v.play().catch(()=>{})}
+link.onclick=()=>{box.showModal();start()};
+function openStoryLink(){
+ if(location.hash==='#story' && !box.open){
+  box.showModal();
+  v.preload='metadata';
+  v.focus();
+ }
+}
+window.addEventListener('hashchange',openStoryLink);
+openStoryLink();
+q('#dismiss').onclick=()=>box.close();
+box.onclick=e=>{if(e.target===box)box.close()};
+box.oncancel=()=>v.pause();box.onclose=()=>{v.pause();if(location.hash==='#story')history.replaceState(null,'',location.pathname+location.search);link.focus({preventScroll:true})};
+v.onended=()=>{v.hidden=true;end.hidden=false;end.querySelector('a').focus()};
+q('#again').onclick=()=>{v.currentTime=0;start();v.focus()};
+})();
+</script></body>
 </html>
