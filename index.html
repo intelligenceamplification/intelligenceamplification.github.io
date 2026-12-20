@@ -845,18 +845,46 @@ switchLanguage(language);
 </script>
 <dialog id="storyFilm" aria-labelledby="storyTitle">
 <div class="bar"><span id="storyTitle">Desmond Wood · My story</span><button id="dismiss" aria-label="Close video" autofocus>×</button></div>
-<video controls playsinline preload="none" poster="desmond-wood-story.jpg" src="desmond-wood-story.mp4"><track kind="captions" srclang="en" label="English" src="data:text/vtt;base64,V0VCVlRUCgowMDowMDowNC4zNTAgLS0+IDAwOjAwOjA3LjEwMApBSSBpcyBhYmxlIHRvIGRvIG1vcmUKCjAwOjAwOjA3LjEwMCAtLT4gMDA6MDA6MDguOTUwCnRoYW4gbW9zdCBwZW9wbGUgdGhpbmsgaXQgY2FuIGRvLgoKMDA6MDA6MDkuMjUwIC0tPiAwMDowMDoxMi4wMDAKVGhpcyBpcyBrbm93biBhcyBjYXBhYmlsaXR5IG92ZXJoYW5nLgoKMDA6MDA6MTUuMTgwIC0tPiAwMDowMDoxNy4yMDAKTGV0IG1lIHNob3cgeW91IHR3byBleGFtcGxlcwoKMDA6MDA6MTcuNDAwIC0tPiAwMDowMDoxOS4wMzAKb2Ygd2hhdCBJ4oCZdmUgYmVlbiBhYmxlIHRvIGNyZWF0ZS4KCjAwOjAwOjE5LjA0MCAtLT4gMDA6MDA6MjEuODUwCk15IGxhbmd1YWdlIGxlYXJuaW5nIGFwcCBjYWxsZWQgTnVldm8gRmxvdwoKMDA6MDA6MjEuOTAwIC0tPiAwMDowMDoyNS43MDAKYW5kIGEgbWluZCB0cmFpbmluZyBhcHAKY2FsbGVkIEF3YXJlIFByZXNlbmNlLgoKMDA6MDA6MjcuMjAwIC0tPiAwMDowMDozMC4yMDAKV2hlbiBPcGVuQUkgbGF1bmNoZWQgQ2hhdEdQVAoKMDA6MDA6MzAuMjAwIC0tPiAwMDowMDozMi43MDAKaW4gTm92ZW1iZXIgb2YgMjAyMiwKCjAwOjAwOjMyLjcwMCAtLT4gMDA6MDA6MzUuMTAwCkkgdXNlZCBpdCB2aWEgdGhlIHdlYnNpdGUuCgowMDowMDozNS4xMDAgLS0+IDAwOjAwOjM3LjU1MApBbmQgSSBpbnR1aXRlZCBpbiB0aGF0IG1vbWVudAoKMDA6MDA6MzcuNTUwIC0tPiAwMDowMDozOC4zNTAKdGhhdCB0aGlzIGlzIGl0LgoKMDA6MDA6MzguMzUwIC0tPiAwMDowMDo0MS43MDAKVGhpcyBpcyB3aGF0IEnigJl2ZSBiZWVuIHdhaXRpbmcgb24KCjAwOjAwOjQxLjcwMCAtLT4gMDA6MDA6NDMuNjAwCm15IHdob2xlIGxpZmUuCgowMDowMDo0My42MDAgLS0+IDAwOjAwOjQ2LjY1MApJbiBsYXRlIDIwMjQsIE9wZW5BSSByZWxlYXNlZAoKMDA6MDA6NDYuNjUwIC0tPiAwMDowMDo0OS43ODAKdGhlaXIgQWR2YW5jZWQgVm9pY2UgTW9kZS4KCjAwOjAwOjQ5Ljc4MCAtLT4gMDA6MDA6NTIuOTIwClRoZSBpbnRyb2R1Y3Rpb24gb2YgYWdlbnRzIGNhbWUgaW4gMjAyNS4KCjAwOjAwOjUyLjkyMCAtLT4gMDA6MDA6NTQuMDYwClRoZXkgd2VyZSBub3QgdGhhdCBnb29kLgoKMDA6MDA6NTQuMDYwIC0tPiAwMDowMDo1NS43NTAKVGhleSB3ZXJlIGdpbW1pY2t5LgoKMDA6MDA6NTUuNzUwIC0tPiAwMDowMDo1OS4wMDAKQnV0IHNvbWV0aGluZyBmdW5kYW1lbnRhbGx5IGNoYW5nZWQgaW4gMjAyNgoKMDA6MDA6NTkuMDAwIC0tPiAwMDowMTowMS4zNTAKYmVjYXVzZSBmb3IgdGhlIGZpcnN0IHRpbWUsCgowMDowMTowMS4zNTAgLS0+IDAwOjAxOjA0LjMzMApJIGFuZCBvdGhlcnMgZmVsdCBsaWtlIHdvcmtpbmcgYWxvbmdzaWRlCgowMDowMTowNC4zMzAgLS0+IDAwOjAxOjA3LjAwMApleHBlcnRzIGluIElULCBpbiBjeWJlcnNlY3VyaXR5LAoKMDA6MDE6MDcuMDAwIC0tPiAwMDowMTowOS45OTAKaW4gc29mdHdhcmUgZW5naW5lZXJpbmcgYW5kIHNvIG9uLgoKMDA6MDE6MTAuMDAwIC0tPiAwMDowMToxMy44MDAKU28gdGhlcmXigJlzIGFuIGV4cHJlc3Npb24gaW4gdGhlIEFJIGNvbW11bml0eSwKCjAwOjAxOjEzLjgwMCAtLT4gMDA6MDE6MTUuNDAwCmFuZCBpdCBnb2VzLAoKMDA6MDE6MTUuNDAwIC0tPiAwMDowMToxNi44ODAK4oCcRmVlbGluZyB0aGUgQUdJLuKAnQoKMDA6MDE6MTYuODgwIC0tPiAwMDowMToxOS40MDAKQW5kIHRvIGJlIHRvdGFsbHkgaG9uZXN0IHdpdGggeW91LAoKMDA6MDE6MTkuNDAwIC0tPiAwMDowMToyMi43ODAKSSBhbSBmZWVsaW5nIHRoZSBBR0kgcmlnaHQgYWJvdXQgbm93LgoKMDA6MDE6MjIuNzgwIC0tPiAwMDowMToyNS43MDAKVGhhdCBpcyB0byBzYXksIGEgc3lzdGVtIHRoYXQgY2FuCgowMDowMToyNS43MDAgLS0+IDAwOjAxOjI4Ljk1MApzaW11bGF0ZSwgcmVwbGljYXRlCgowMDowMToyOC45NTAgLS0+IDAwOjAxOjMxLjI1MAp0aGUgY29nbml0aXZlIGNhcGFiaWxpdGllcwoKMDA6MDE6MzEuMjUwIC0tPiAwMDowMTozNC4wMDAKb2YgYW4gYXZlcmFnZSBodW1hbiBiZWluZy4gTm90IGV4cGVydCwKCjAwOjAxOjM0LjAwMCAtLT4gMDA6MDE6MzYuNTAwCmJ1dCB3ZSBkbyBoYXZlIG1vZGVscyB0aGF0IGNhbiBkbyB0aGF0IGFscmVhZHkuCgowMDowMTozNi41MDAgLS0+IDAwOjAxOjM5LjEwMApTbyBJ4oCZbSBub3QganVzdCBmZWVsaW5nIHRoZSBBR0kuCgowMDowMTozOS4xMDAgLS0+IDAwOjAxOjQxLjE3MApJ4oCZbSBmZWVsaW5nIHdoYXQgRGFyaW8gQW1vZGVpIGNhbGxlZAoKMDA6MDE6NDEuMTcwIC0tPiAwMDowMTo0NC4wMjMKcG93ZXJmdWwgQUkgcmlnaHQgbm93LgoKMDA6MDE6NDQuMDIzIC0tPiAwMDowMTo0Ni4xMjMKQW5kIG1hbnkgcGVvcGxlIHN0aWxsIGRvbuKAmXQga25vdywKCjAwOjAxOjQ2LjEyMyAtLT4gMDA6MDE6NDkuMjAzCmFzIEkgc2FpZCBlYXJsaWVyLCB3aGF0IEFJIGlzIGN1cnJlbnRseQoKMDA6MDE6NDkuMjAzIC0tPiAwMDowMTo1Mi4wMzMKY2FwYWJsZSBvZiBkb2luZyByaWdodCBub3cuCgowMDowMTo1Mi4wMzMgLS0+IDAwOjAxOjU0LjAxMwpBbmQgdGhhdOKAmXMgd2h5IEnigJl2ZSBsYXVuY2hlZAoKMDA6MDE6NTQuMDEzIC0tPiAwMDowMTo1NS45NTMKSW50ZWxsaWdlbmNlIEFtcGxpZmljYXRpb24sCgowMDowMTo1NS45NTMgLS0+IDAwOjAxOjU4LjU5Mwp0byBoZWxwIHlvdSBhbXBsaWZ5IHlvdXIgaW50ZWxsaWdlbmNlLgoKMDA6MDE6NTguNTkzIC0tPiAwMDowMjowMS40OTMKWWVzLCBJ4oCZbSBmZWVsaW5nIHRoZSBodW1hbi1sZXZlbAoKMDA6MDI6MDEuNDkzIC0tPiAwMDowMjowNC44MTMKaW50ZWxsaWdlbmNlIGluIGRpZ2l0YWwgZm9ybSByaWdodCBub3cuCgowMDowMjowNC44MTMgLS0+IDAwOjAyOjA3LjAzMwpBbmQgSeKAmWxsIHNob3cgeW91IGhvdyB0byBmZWVsIGl0CgowMDowMjowNy4wMzMgLS0+IDAwOjAyOjA5LjA2MwphbmQgbWF4aW1pemUgaXQgYW5kIHVzZSBpdAoKMDA6MDI6MDkuMDYzIC0tPiAwMDowMjoxMC41MzMKdG8geW91ciBhZHZhbnRhZ2UgYXMgd2VsbCwKCjAwOjAyOjEwLjUzMyAtLT4gMDA6MDI6MTIuNzUzCmtlZXBpbmcgaHVtYW5zIGluIHRoZSBsb29wCgowMDowMjoxMi43NTMgLS0+IDAwOjAyOjE0LjQyMwp3aGVyZSB3ZSB0cnVseSBtYXR0ZXIuCg=="></video>
+<video controls playsinline preload="metadata" poster="desmond-wood-story.jpg" aria-label="Desmond Wood’s story"><track kind="captions" srclang="en" label="English" src="story-en.vtt"></video>
+<div id="filmHelp" hidden style="padding:14px;text-align:center"><span role="status">Playback interrupted.</span> <button id="filmRetry">Try again</button> <a href="story-mobile-v2.mp4" style="padding:8px;background:none;color:#264964;text-decoration:underline">Open video directly</a></div>
 <div class="ending" hidden><h2>What would you like to do with AI?</h2><p>Bring one thing you’d like to learn, make or do. I’ll work with you one-on-one to get started.</p>
 <a href="mailto:desmondwood@me.com?subject=One-on-one%20AI%20guidance">Email Desmond ↗</a><button id="again">Watch again</button></div></dialog>
 <script>
 (()=>{
 const q=s=>document.querySelector(s),box=q('#storyFilm'),v=box.querySelector('video'),end=box.querySelector('.ending'),link=q('#storyLaunch');
-function start(){end.hidden=true;v.hidden=false;v.play().catch(()=>{})}
+const help=q('#filmHelp');
+const small='story-mobile-v2.mp4',large='desmond-wood-story.mp4';
+const mobile=matchMedia('(pointer:coarse), (max-width: 900px)').matches;
+let alternate=false;
+function prepare(){
+ if(!v.hasAttribute('src')) v.src=mobile?small:large;
+}
+function playFilm(){
+ v.play().catch(error=>{
+  if(box.open && error.name!=='AbortError' && error.name!=='NotAllowedError') help.hidden=false;
+ });
+}
+function start(){end.hidden=true;v.hidden=false;prepare();playFilm()}
+v.addEventListener('playing',()=>help.hidden=true);
+v.addEventListener('error',()=>{
+ if(!box.open)return;
+ help.hidden=false;
+ if(!alternate){
+  alternate=true;
+  v.src=mobile?large:small;
+  playFilm();
+ }
+});
+q('#filmRetry').onclick=()=>{
+ alternate=true;
+ v.src=small+'?retry='+Date.now();
+ start();
+};
 link.onclick=()=>{box.showModal();start()};
 function openStoryLink(){
  if(location.hash==='#story' && !box.open){
   box.showModal();
-  v.preload='metadata';
+  prepare();
   v.focus();
  }
 }
@@ -865,7 +893,7 @@ openStoryLink();
 q('#dismiss').onclick=()=>box.close();
 box.onclick=e=>{if(e.target===box)box.close()};
 box.oncancel=()=>v.pause();box.onclose=()=>{v.pause();if(location.hash==='#story')history.replaceState(null,'',location.pathname+location.search);link.focus({preventScroll:true})};
-v.onended=()=>{v.hidden=true;end.hidden=false;end.querySelector('a').focus()};
+v.onended=()=>{help.hidden=true;v.hidden=true;end.hidden=false;end.querySelector('a').focus()};
 q('#again').onclick=()=>{v.currentTime=0;start();v.focus()};
 })();
 </script></body>
