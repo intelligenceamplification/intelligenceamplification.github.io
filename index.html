@@ -133,9 +133,13 @@
   @media(max-width:720px){.layout{grid-template-columns:1fr;gap:1.6rem;margin-top:2rem}h1{margin-bottom:1rem}.answer{min-height:3.8rem}.support{grid-row:2}.eyeline{margin-bottom:.55rem}}
 </style>
 <style>
-#storyLaunch{display:flex;gap:.55rem;align-items:center;padding:0 .3rem;min-height:44px;margin-top:8px;font:500 16px system-ui;color:var(--blue);border:0;background:none}
-#storyLaunch span{font-size:.88em;opacity:.85}
-#storyLaunch:hover{text-decoration:underline}
+#home .home-hero .actions{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+#home #storyLaunch{display:inline-flex;gap:.7rem;align-items:center;justify-content:center;padding:0 1.4rem;min-height:58px;font:600 18px system-ui;color:white;background:#264964;border:0;border-radius:10px;cursor:pointer;text-decoration:none}
+#home #storyLaunch span{font:500 16px system-ui;color:#e6eef5}
+#home #storyLaunch:hover{background:#17364f}
+#home #home-experience{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-top:6px;padding:0 1rem;color:#264964;background:transparent;border:1.5px solid #7892a6;border-radius:9px;font:600 16px system-ui;cursor:pointer}
+#home #home-experience:hover{background:#e8eff5;border-color:#264964}
+@media(max-width:480px){#home #storyLaunch{padding:0 1rem;min-height:54px;font-size:17px}}
 #storyFilm{position:fixed;inset:0;margin:auto;padding:0;width:min(94vw,1120px,150dvh);max-width:none;max-height:98dvh;border:none;border-radius:16px;background:#fff;color:#162837;box-shadow:0 24px 90px #0004}
 #storyFilm::backdrop{background:#0a1623db;backdrop-filter:blur(10px)}
 html:has(#storyFilm[open]){overflow:hidden}
@@ -162,8 +166,9 @@ html:has(#storyFilm[open]){overflow:hidden}
         <h1 id="home-title" tabindex="-1">Amplify your<br>intelligence.</h1>
         <p class="anchor">What can you do with AI that you couldn’t do before?</p>
         <div class="actions">
-          <button class="solid" id="home-experience">See AI do the work →</button>
-        </div><button id="storyLaunch" aria-haspopup="dialog"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" stroke="currentColor" fill="none"/><path d="M10 7.8 16 12 10 16.2Z" fill="currentColor"/></svg> Watch my story <span>· &nbsp;2:19</span></button>
+          <button id="storyLaunch" aria-haspopup="dialog"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" stroke="currentColor" fill="none"/><path d="M10 7.8 16 12 10 16.2Z" fill="currentColor"/></svg> Watch my story <span>· &nbsp;2:19</span></button>
+          <button id="home-experience">See AI do the work →</button>
+        </div>
       </div>
       <img src="assets/hero-lens-engraved.png" width="1448" height="1086" alt="Transparent optical form bearing the letters IA">
     </div>
