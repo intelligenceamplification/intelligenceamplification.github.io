@@ -1,0 +1,221 @@
+{
+  "issue": "03",
+  "title": "Intelligence Accelerates. Can Human Agency Keep Pace?",
+  "checked_at": "2026-12-27",
+  "narrated_words": 2788,
+  "sections": [
+    {
+      "section": "Frontier AI, Software & Research Agents",
+      "sources": [
+        {
+          "title": "Anthropic: December AI R&D Risk Update",
+          "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+          "note": "10 December 2026; company assessment, with redactions."
+        },
+        {
+          "title": "Dwarkesh Patel: internal and external models",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "note": "2 December 2026; policy argument."
+        },
+        {
+          "title": "OpenAI: EIM-1 incident and December 23 update",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+          "note": "20 December, updated 23 December 2026; company investigation."
+        },
+        {
+          "title": "OpenAI: A Sonnet for Another Machine",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "note": "Detailed follow-up. Social behavior alone does not establish subjective experience."
+        }
+      ]
+    },
+    {
+      "section": "Medicine & Health",
+      "sources": [
+        {
+          "title": "Chen and colleagues: randomized physician-assistance trial",
+          "url": "https://www.nature.com/articles/s41591-026-04765-0",
+          "note": "9 December 2026; journal abstract and hospital account checked; full journal methods were not accessible."
+        },
+        {
+          "title": "PUMCH: trial design, results, and confidence limitation",
+          "url": "https://www.pumch.cn/en/detail/47429.html",
+          "note": "17 December 2026; participating institution account. Case assessments, not a patient-outcomes trial."
+        }
+      ]
+    },
+    {
+      "section": "Education, Learning & Accessibility",
+      "sources": [
+        {
+          "title": "Walker and colleagues: Stanford November evidence review",
+          "url": "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review",
+          "note": "10 November 2026; synthesis of studies published October 2025–June 2026. Practical learning checks are IAM editorial recommendations."
+        }
+      ]
+    },
+    {
+      "section": "Scientific Discovery & Space Technology",
+      "sources": [
+        {
+          "title": "Google DeepMind: Gemini-assisted scientific workflows",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "note": "15 December 2026; company-reported protein results on 15 targets."
+        },
+        {
+          "title": "Nolan Koblischke: search in public telescope data",
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "note": "8 December 2026; researcher account hosted by the model developer."
+        },
+        {
+          "title": "Han and colleagues: TESS outer Solar System search",
+          "url": "https://arxiv.org/abs/2611.18452",
+          "note": "13 November 2026; preprint. Independent search; dwarf planet classification remains provisional."
+        }
+      ]
+    },
+    {
+      "section": "Robotics & Physical Work",
+      "sources": [
+        {
+          "title": "Dwarkesh Patel interviews Sergey Levine",
+          "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+          "note": "22 December 2026; researcher interview and forecasts. Household example and evaluation criteria are IAM analysis."
+        }
+      ]
+    },
+    {
+      "section": "Climate, Energy & Infrastructure",
+      "sources": [
+        {
+          "title": "IEA: December energy and AI platform and observatory update",
+          "url": "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai",
+          "note": "10 December 2026; institutional announcement. Infrastructure questions and distributional analysis are IAM editorial synthesis."
+        }
+      ]
+    },
+    {
+      "section": "Work, Economics & the Household",
+      "sources": [
+        {
+          "title": "Anthropic: Undercurrents",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "note": "15 December 2026; US aggregate analysis, observational comparisons, and user surveys; not a global causal estimate."
+        },
+        {
+          "title": "Brynjolfsson, Li, and Raymond: Generative AI at Work",
+          "url": "https://academic.oup.com/qje/article/140/2/889/7990658",
+          "note": "2025; workplace study, productivity rather than pay."
+        },
+        {
+          "title": "Autor and Neil Thompson: expertise and automation",
+          "url": "https://www.digitalistpapers.com/vol2/autorthompson",
+          "note": "The Digitalist Papers, Volume 2; expertise framework. Neil Thompson is distinct from Alan D. Thompson."
+        },
+        {
+          "title": "Anthropic: Economic primitives",
+          "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+          "note": "15 January 2026; November 2025 usage; modeled job-content changes."
+        },
+        {
+          "title": "Acemoglu, Autor, and Johnson: Building pro-worker AI",
+          "url": "https://shapingwork.mit.edu/research/building-pro-worker-ai/",
+          "note": "February 2026; policy framework."
+        },
+        {
+          "title": "Fortune: Suleyman’s forecast",
+          "url": "https://fortune.com/2026/12/07/microsoft-ai-mustafa-suleyman-claude-chatgpt-suffer-consciousness-human-level-performance-2028-brainstorm-ai/",
+          "note": "7 December 2026."
+        },
+        {
+          "title": "Federal Reserve: inflation explained",
+          "url": "https://www.federalreserve.gov/faqs/economy_14419.htm",
+          "note": "Background explanation; no claim about the current inflation rate."
+        },
+        {
+          "title": "World Bank: uses and limitations of PPPs",
+          "url": "https://www.worldbank.org/en/brief/2021/05/18/vc-uses",
+          "note": "Background framework. Household arithmetic is hypothetical; taxes and unlisted expenses excluded."
+        }
+      ]
+    },
+    {
+      "section": "Geopolitics, Safety & Public Power",
+      "sources": [
+        {
+          "title": "METR: agent control and monitoring assessment",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "note": "22 December 2026; assessment window October–December; tests do not establish completed end-to-end sabotage."
+        },
+        {
+          "title": "METR: plausible worst-case misalignment assessment",
+          "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+          "note": "22 December 2026; uncertainty and disagreements reported; Model 7 not studied in depth."
+        },
+        {
+          "title": "Dwarkesh Patel interviews Paul Christiano",
+          "url": "https://www.dwarkesh.com/p/paul-christiano-2",
+          "note": "16 November 2026; private-capacity risk judgments and forecasts."
+        },
+        {
+          "title": "Mustafa Suleyman: December Axios interview",
+          "url": "https://www.youtube.com/watch?v=-IHgoWzVN2U",
+          "note": "2 December 2026; interview, not a measured outcome."
+        },
+        {
+          "title": "Microsoft AI: Towards Humanist Superintelligence",
+          "url": "https://microsoft.ai/news/towards-humanist-superintelligence/",
+          "note": "Earlier statement of principles, not a December release."
+        },
+        {
+          "title": "Bill Gates: an open letter to Congress",
+          "url": "https://www.gatesnotes.com/home/home-page-topic/reader/an-open-letter-to-congress",
+          "note": "December 2026; US policy proposals with wider relevance."
+        }
+      ]
+    },
+    {
+      "section": "Systems Convergence: What to Watch Next",
+      "sources": [
+        {
+          "title": "Alan D. Thompson: The Memo, AGI announcement",
+          "url": "https://lifearchitect.substack.com/p/agi-100",
+          "note": "13 December 2026; attributed assessment under his definition, not independently established consensus."
+        },
+        {
+          "title": "Alan D. Thompson: public livestream",
+          "url": "https://www.youtube.com/watch?v=EsKs_ff0ZYY",
+          "note": "13 December 2026; companion session. Written announcement is the source checked for the claim."
+        },
+        {
+          "title": "Thompson: countdown framework and supporting links",
+          "url": "https://lifearchitect.ai/agi/",
+          "note": "Checked 27 December 2026. Closing questions and synthesis are IAM editorial analysis."
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "This ledger records source checks, not independent replication.",
+    "The RaDaR journal abstract and participating hospital account were checked; complete journal methods were not accessible.",
+    "The November education review synthesizes studies from October 2025 through June 2026; it is not a December trial.",
+    "Google protein results concern selected targets and are company-reported. Astronomy includes a preprint and a developer-hosted researcher account.",
+    "OpenAI’s December 23 update supersedes aspects of the preliminary December 20 interpretation. No malicious activity was found in its reported investigation.",
+    "METR distinguishes observed incidents and test findings from worst-case possibilities, and reports limits and disagreements.",
+    "Anthropic December economic results concern US aggregates, user surveys, and observational comparisons; they do not establish global causal wage effects.",
+    "Earlier Anthropic deskilling analysis models job-content changes rather than observed loss of worker proficiency.",
+    "Interview predictions and Thompson’s AGI assessment are attributed judgments. No consensus or consciousness conclusion is claimed.",
+    "The household calculation is hypothetical, includes stated expenses and time, and excludes tax."
+  ],
+  "narration": {
+    "provider": "Sound",
+    "voice": "Original IAM editorial narrator",
+    "alignment": "MMS_FA acoustic forced alignment",
+    "transcriptScreening": "Whisper small.en; numbers and currency normalized for comparison",
+    "durationSeconds": 1238.3234,
+    "words": 2788,
+    "blocks": 71,
+    "subjectiveListening": "Assistant playback was unavailable; technical and transcript checks do not establish pronunciation or subjective voice quality.",
+    "leveling": "Two-pass podcast loudness normalization; recording duration and word timing unchanged."
+  }
+}

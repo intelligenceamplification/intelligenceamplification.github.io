@@ -3,9 +3,9 @@
 The current issue opens directly at `/intelligence/`, with full read-along
 controls and one quiet Previous issues link. `/intelligence/archive/` lists
 published editions; permanent readers live at `/intelligence/issues/01/`,
-`/intelligence/issues/02/`, and subsequent issue numbers. Issue 02 is the
-November 2026 edition. Publish one issue per calendar month, twelve per year,
-with editorial approval. Issue 03 is planned for December 2026. No automated
+`/intelligence/issues/02/`, and subsequent issue numbers. Issue 03 is the
+December 2026 edition. Publish one issue per calendar month, twelve per year,
+with editorial approval. The next new issue is January 2027. No automated
 publishing schedule is created. Polishing retains the issue number and date.
 
 `editions.json` contains released edition metadata. `scripts/build-issue-archive.py`
@@ -19,20 +19,41 @@ archive routes. Every edition has canonical and social-sharing metadata.
 
 ## Narration
 
-Sky is Kokoro `af_sky`, American English. Audio is generated once at publication
-time, served as a static MP3, and synchronized with `HTMLAudioElement.currentTime`.
+Issue 03 introduces the editor-approved Sound narrator, created for IAM with a
+warm, clear delivery and composed, conversational news analysis. Reuse this
+private saved voice for future issues. The private voice identifier and original
+WAV/continuation pairs stay outside the website. Issues 01 and 02 retain their
+original Kokoro `af_sky` recordings.
+
+Audio is generated once at publication time, served as a static MP3, and
+synchronized with `HTMLAudioElement.currentTime`.
 No browser speech synthesis, Gemini quota, API key, or visitor model download is
 required. Model-derived timestamps are approximate speech alignments and still
 need listening QA; they are not a claim of independently measured word accuracy.
 
-From the repository root, with Python 3.12 and ffmpeg installed:
+For new Sound narration, generate coherent speech sections with the approved
+voice, save each original WAV and matching continuation, and pass a private
+assembly manifest to `scripts/align-sound-narration.py`. It transcribes for
+coverage checks with Whisper small.en, aligns article words acoustically with
+MMS_FA (normalizing spoken numbers), trims only
+exterior silence on copies, matches levels, and exports the MP3 and word manifest.
+It blocks missing blocks, poor transcript coverage, and words without duration.
+ASR screening does not establish pronunciation or subjective audio quality.
+
+```sh
+python -m pip install -r scripts/requirements-sound-alignment.txt
+python scripts/align-sound-narration.py --takes /private/path/takes.json --input intelligence/issues/03/index.html --cache /private/path/model-cache --edition issue-03-20261227
+python scripts/build-issue-archive.py
+```
+
+For maintenance of the historical Kokoro recordings, with Python 3.12 and ffmpeg:
 
 ```sh
 python -m pip install -r scripts/requirements-tts.txt
 python scripts/generate-narration.py --edition issue-01 --revision 20261031
 ```
 
-For a new permanent edition page, select it explicitly:
+For the historical Issue 02 recording, select its permanent page explicitly:
 
 ```sh
 python scripts/generate-narration.py --edition issue-02 --revision 20261106 --input intelligence/issues/02/index.html
@@ -46,7 +67,7 @@ model. Visitors only download the MP3 and timing manifest.
 
 The generator extracts the article's section headings, lesson subheadings,
 subtitles and readable paragraphs. It maps
-Kokoro's token timestamps onto the displayed words and rejects missing or
+Kokoro's token timestamps or Sound's forced alignments onto displayed words and rejects missing or
 nonmonotonic alignments. The player rejects mismatched text/timings rather than
 silently narrating a stale recording. The Issue 01 refresh uses
 `audio/issue-01-20261031.mp3` and `audio/issue-01-20261031.json` so cached recordings

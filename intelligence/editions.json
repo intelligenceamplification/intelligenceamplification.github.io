@@ -1,7 +1,18 @@
 {
   "cadence": "monthly",
-  "nextIssueMonth": "2026-12",
+  "nextIssueMonth": "2027-01",
   "editions": [
+    {
+      "issue": "03",
+      "date": "2026-12-27",
+      "month": "2026-12",
+      "title": "Intelligence Accelerates. Can Human Agency Keep Pace?",
+      "summary": "AI-assisted research, medicine, learning, robotics, livelihoods, and the urgent question of human control as AGI claims advance.",
+      "readingMinutes": 14,
+      "manifest": "audio/issue-03-20261227.json",
+      "status": "published",
+      "listeningSeconds": 1238.3234
+    },
     {
       "issue": "02",
       "date": "2026-11-06",
