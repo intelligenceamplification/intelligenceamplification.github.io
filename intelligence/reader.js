@@ -1,4 +1,4 @@
-/* Sky recordings and timings are generated together; the audio clock is authoritative. */
+/* Each recording has verified word timings; its audio clock is authoritative. */
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
@@ -100,10 +100,12 @@
   async function load() {
     try {
       const response = await fetch(manifestUrl);
-      if (!response.ok) throw new Error('Missing Sky manifest');
+      if (!response.ok) throw new Error('Missing narration manifest');
       const data = await response.json();
       const blocks = [...document.querySelectorAll('#article h2, #article h3, #article .readable, #article .section-deck')];
-      if (data.voice !== 'af_sky' || data.alignment !== 'kokoro-model-durations' ||
+      const supportedAlignment = data.alignment === 'kokoro-model-durations' ||
+        data.alignment === 'whisper-forced-alignment' || data.alignment === 'mms-forced-alignment';
+      if (typeof data.voice !== 'string' || !data.voice.trim() || !supportedAlignment ||
           !Number.isFinite(data.duration) || data.duration <= 0 ||
           JSON.stringify(blocks.map(el => el.textContent)) !== JSON.stringify(data.blocks)) {
         throw new Error('Recording and text do not match');
@@ -113,7 +115,7 @@
         w.text !== tokens[i].text || w.block !== tokens[i].block ||
         !Number.isFinite(w.start) || !Number.isFinite(w.end) || w.start < 0 ||
         w.end < w.start || w.end > data.duration || (i && w.start < data.words[i - 1].start))) {
-        throw new Error('Invalid Sky word timings');
+        throw new Error('Invalid narration word timings');
       }
       for (const el of blocks) {
         const text = el.textContent;
@@ -138,7 +140,7 @@
       status.textContent = 'Ready'; render();
     } catch (error) {
       status.textContent = 'Narration is unavailable for this edition. The text is still available to read.';
-      console.error('Sky reader:', error);
+      console.error('IAM reader:', error);
     }
   }
   load();

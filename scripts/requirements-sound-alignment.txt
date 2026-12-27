@@ -1,0 +1,8 @@
+# Alignment and transcript screening for editor-approved Sound recordings.
+# TorchAudio 2.8 retains the CTC forced-alignment API used by this pipeline.
+torch==2.8.0
+torchaudio==2.8.0
+stable-ts==2.19.1
+faster-whisper==1.2.1
+num2words==0.5.14
+numpy>=1.26,<3

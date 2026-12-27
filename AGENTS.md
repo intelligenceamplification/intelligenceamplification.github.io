@@ -1,6 +1,13 @@
 # Intelligence Amplification
 
-IAM Intelligence is monthly: one numbered issue per calendar month, twelve per year. Keep the latest full reader directly at /intelligence/ and previous editions at permanent issue routes through a quiet Previous issues link. Preserve each edition's own narration and timestamps. Polishing does not increment an issue number or reset its publication date; genuine corrections are dated, and narrated text changes require matching audio/timings. Issue 02 was approved for release on 6 November 2026; the next new issue is December's Issue 03. Do not create automatic publishing tasks.
+IAM Intelligence is monthly: one numbered issue per calendar month, twelve per year. Keep the latest full reader directly at /intelligence/ and previous editions at permanent issue routes through a quiet Previous issues link. Preserve each edition's own narration and timestamps. Polishing does not increment an issue number or reset its publication date; genuine corrections are dated, and narrated text changes require matching audio/timings. Issue 03 was approved for release on 27 December 2026; the next new issue is January 2027's Issue 04. Do not create automatic publishing tasks.
+
+Issue 03 was authorized for live publication on 27 December 2026. The editor
+approved a new private Sound narrator with warmth and clarity, composed news
+precision, and conversational podcast flow. Reuse that approved voice for future
+issues; retain earlier editions' original recordings. Never publish private
+voice identifiers, signed download URLs or Sound continuation files. Match the
+exact article text to verified speech timings and preserve tap-to-read.
 
 Preserve approved artwork, production color tokens, app links and the IAM Reader text, audio, timings and tap-to-seek behavior. Release 1 source lives in release-1/ and compiled browser assets in assets/release-1/. Keep its CSS scoped to #capability-explorer. Use local previews for review; publish only when the user explicitly approves. Release 1 was approved for publication on 1 November 2026. Do not present prepared examples as live model calls or computer-agent runs.
 

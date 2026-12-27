@@ -4,7 +4,7 @@ Descriptor: A Periodical Brief.
 
 ## Editorial direction
 
-A globally relevant public monthly periodical. Desmond Wood guides and approves each publication. Publish one numbered issue per calendar month, creating twelve issues per year; do not create an automatic publishing task. Issue 02 is the November 2026 edition and Issue 03 is planned for December 2026. Later polishing retains the issue number and original publication date. Actual reporting corrections receive a dated explanation; changes to narrated wording require matching regenerated audio and timings. Avoid hype-cycle filler. Do not introduce the personalized ChatGPT brief into this thread or workflow. This change does not modify separate scheduled tasks.
+A globally relevant public monthly periodical. Desmond Wood guides and approves each publication. Publish one numbered issue per calendar month, creating twelve issues per year; do not create an automatic publishing task. Issue 02 is the November 2026 edition and Issue 03 is the December 2026 edition. The next new issue is January 2027's Issue 04. Later polishing retains the issue number and original publication date. Actual reporting corrections receive a dated explanation; changes to narrated wording require matching regenerated audio and timings. Avoid hype-cycle filler. Do not introduce the personalized ChatGPT brief into this thread or workflow. This change does not modify separate scheduled tasks.
 
 The frontier section takes inspiration from the user's description of Dr. Alan D. Thompson's Epic Memo Report: substantive, selective synthesis. This reference is not an affiliation or permission to reproduce paid material.
 
@@ -44,3 +44,11 @@ and AI’s impact on science and space technology. This remains Issue 01 and
 retains its original publication date. Reading and listening estimates must
 match the refreshed text and recording. Each subsequent edition still requires
 the editor’s prompt.
+
+Issue 03, Intelligence Accelerates. Can Human Agency Keep Pace?, is December's
+edition, authorized for publication on 27 December 2026. Future new narration
+uses the editor-approved private Sound narrator: warm, clear, composed, and
+conversational, with BBC/Economist-like editorial precision and podcast flow.
+Preserve historical recordings. Align each new recording to its exact article
+words and verify coverage, timing, playback and tap-to-seek before release.
+Sound voice IDs and original continuation files remain private.
