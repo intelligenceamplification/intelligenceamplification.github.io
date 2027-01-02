@@ -27,6 +27,8 @@
 <script defer src="assets/ia-redesign.js?v=editorial-showcase"></script>
 <script defer src="assets/ia-builder.js?v=workspaces"></script>
 <link rel="stylesheet" href="assets/ia-one-breath.css">
+<link rel="stylesheet" href="assets/session.css">
+<script defer src="assets/session.js"></script>
 <script defer src="assets/ia-one-breath.js"></script>
 <style id="design">
   :root{color-scheme:light;--paper:#f6f7f9;--ink:#161c24;--muted:#4e5a67;--blue:#264964;--rule:#bbc5ce;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,sans-serif}
@@ -545,7 +547,7 @@ html:has(#storyFilm[open]){overflow:hidden}
       <details class="reading-choice"><summary>The advisory practice</summary><div class="reading-copy"><p class="section-number">Advisory Practice</p><h2>Strategic Discernment for AI-Native Institutions</h2><div><p>His work combines ethical clarity, systems thinking, and disciplined human interpretation.</p><p>The aim is better judgment: clearer thinking, stronger responsibility, and more human use of powerful tools.</p></div></div></details>
       <details class="reading-choice"><summary>Available formats</summary><div class="reading-copy"><p class="section-number">Available Formats</p><h2>Built for the room and the decision.</h2><div><p>Keynotes and public talks for schools, nonprofits, civic groups, and ethical-tech communities.</p><p>Workshops on human agency, responsible AI adoption, and intelligence amplification in practice.</p><p>Executive or leadership briefings for organizations that want depth beyond hype, panic, or automation theater.</p></div></div></details>
     </div>
-    <button class="link" data-page="contact">Contact Desmond →</button>
+    <button class="link" data-page="contact">Schedule a session →</button>
 
   </section>
   <section id="about" class="wide reading-panel" aria-labelledby="about-title" hidden>
@@ -558,16 +560,71 @@ html:has(#storyFilm[open]){overflow:hidden}
     <div class="actions"><button class="link" data-page="work">See the work →</button><button class="link" data-page="contact">Get in touch →</button></div>
 
   </section>
-  <section id="contact" class="wide reading-panel" aria-labelledby="contact-title" hidden>
+  <section id="contact" aria-labelledby="contact-title" hidden>
     <button class="link back-link" data-page="home">← Home</button>
-    <h1 id="contact-title" tabindex="-1">Start a conversation.</h1>
+    <div class="ia-session">
+<div class="intro">
+  <div>
+    <div class="person"><img src="assets/desmond-wood-professional.png" alt="">Desmond Wood</div>
+    <h1 id="contact-title" tabindex="-1">Let’s <em>talk.</em></h1>
+    <p class="lead">Bring an idea you want to build, a decision you’re weighing, or a question about AI in your work.</p>
+    <p class="meta">Introductory conversation &nbsp;·&nbsp; 30 min &nbsp;·&nbsp; Video</p>
+  </div>
+  <nav aria-label="Other ways to connect"><a href="mailto:desmondwood@me.com">Email Desmond</a><a href="https://www.linkedin.com/in/desmondwood/">LinkedIn ↗</a></nav>
+</div>
 
-    <p class="anchor">For keynotes, workshops, advisory conversations, or a practical idea to explore.</p>
-    <p>Send a concise note with the audience, context, and desired outcome.</p>
-    <div class="actions"><a class="solid" href="mailto:desmondwood@me.com?subject=A%20conversation%20about%20Intelligence%20Amplification">Email Desmond ↗</a><a class="link" href="https://www.linkedin.com/in/desmondwood/">LinkedIn ↗</a></div>
+<div class="panel">
+  <section id="booking-waiting">
+    <h2 tabindex="-1">Schedule a session</h2>
+    <p class="note" id="booking-availability" role="status">Checking available times…</p>
+    <button class="edit" id="booking-reload-slots" hidden>Check again</button>
+  </section>
+  <section id="booking-schedule" hidden>
+    <h2 tabindex="-1">Choose a time</h2>
+
+    <div class="row month">
+      <h3 id="booking-month" aria-live="polite"></h3>
+      <div class="arrows"><button id="booking-prev" aria-label="Previous five dates">←</button><button id="booking-next" aria-label="Next five dates">→</button></div>
+    </div>
+    <div class="days" id="booking-dates" role="group" aria-label="Available dates"></div>
+    <h3 id="booking-day-title" aria-live="polite"></h3>
+    <div class="times" id="booking-times" role="group" aria-labelledby="booking-day-title"></div>
+    <label class="zone">Time zone <select id="booking-zone"></select></label>
+  </section>
+  <section id="booking-details" hidden>
+    <h2 tabindex="-1">Your conversation</h2>
+    <p class="choice"></p>
+    <button class="edit" data-session-back="schedule">Change time</button>
+    <form id="booking-session">
+      <label>Name<input id="booking-guest" required pattern=".*\S.*" autocomplete="name" maxlength="90"></label>
+      <label>Email<input type="email" id="booking-email" required autocomplete="email" maxlength="200"></label>
+      <label>Video call<select id="booking-platform"></select></label>
+      <label>What would you like to leave with? <small>(optional)</small><textarea id="booking-topic" rows="2" maxlength="500" placeholder="I’d like to see what it would take to build…"></textarea></label>
+      <button class="primary">Send verification code →</button>
+    </form>
+    <p class="note">We’ll email a code to verify your address before booking.</p>
+  </section>
+  <section id="booking-verify" hidden>
+    <h2 tabindex="-1">Check your email</h2>
+    <p class="choice"></p>
+    <p class="note" id="booking-sent-to"></p>
+    <form id="booking-verify-form">
+      <label>Six-digit code<input id="booking-verification" type="text" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" autocomplete="one-time-code" required></label>
+      <button class="primary">Confirm booking →</button>
+    </form>
+    <button class="edit" data-session-back="details">Edit details or request a new code</button>
+  </section>
+  <section id="booking-finish" hidden>
+    <h2 tabindex="-1">You’re booked <em>with Desmond.</em></h2>
+    <p class="choice"></p>
+    <p class="note">Look for your calendar invitation by email. To change your booking, reply to Desmond.</p>
+    <a id="booking-join-session" class="primary" target="_blank" rel="noopener noreferrer">Open meeting link ↗</a>
+    <button class="edit" id="booking-restart">Schedule another session</button>
+  </section>
+  <p id="booking-session-status" class="note" role="status"></p>
+</div>
+    </div>
     <div class="reading-list"><details class="reading-choice"><summary>Inquire about a specific service</summary><div class="reading-copy"><div class="contact-options"><a class="text-link" href="mailto:desmondwood@me.com?subject=Request%20a%20keynote">Keynote inquiry (email)</a><a class="text-link" href="mailto:desmondwood@me.com?subject=Request%20a%20workshop">Request a Workshop</a><a class="text-link" href="mailto:desmondwood@me.com?subject=Request%20an%20advisory%20conversation">Request an Advisory Conversation</a></div></div></details></div>
-    <p class="direct-email">Direct email: <a href="mailto:desmondwood@me.com">desmondwood@me.com</a></p>
-
   </section>
   <section id="framework" class="wide reading-panel" aria-labelledby="framework-title" hidden>
     <button class="link back-link" data-page="home">← Home</button>
@@ -635,7 +692,7 @@ html:has(#storyFilm[open]){overflow:hidden}
       <li><button class="link" data-page="models">Model evidence &amp; methods →</button></li>
       <li><button class="link" data-page="work">Talks, workshops &amp; advisory →</button></li>
       <li><button class="link" data-page="about">About Desmond →</button></li>
-      <li><button class="link" data-page="contact">Contact →</button></li>
+      <li><button class="link" data-page="contact">Contact &amp; scheduling →</button></li>
     </ul>
   </nav>
 </main>
@@ -700,6 +757,7 @@ function show(page, updateUrl = true) {
   if (page !== 'build') audio.pause();
   for (const id of pages) pick(id).hidden = id !== page;
   view = page;
+  if (page === 'contact') pick('contact').dispatchEvent(new Event('session-open'));
   pick('index-toggle').textContent = page === 'index' ? 'Close menu' : 'Menu';
   pick('index-toggle').setAttribute('aria-expanded', String(page === 'index'));
   const chapterTitle = page === 'book' && document.querySelector('[data-book-chapter]:not([hidden]) h2');

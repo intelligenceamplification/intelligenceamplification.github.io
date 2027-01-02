@@ -1,0 +1,64 @@
+main:has(#contact:not([hidden])) {padding-top:clamp(1.4rem,3vw,3rem);max-width:80rem}
+#contact .reading-list {max-width:36rem}
+#contact .ia-session {
+  & .row, & .person, & nav {display:flex;align-items:center;gap:1rem}
+  & button {min-height:44px}
+  & select, & input, & textarea {font:inherit}
+  & form select {display:block;border:1px solid var(--rule);color:var(--ink);width:100%;margin-top:.25rem;padding:.6rem;background:#fcfdfe}
+  & .primary {text-decoration:none;text-align:center;display:block;box-sizing:border-box}
+  & #booking-session-status:empty {display:none}
+  & .times {grid-template-columns:repeat(auto-fit,minmax(min(100%,5.3rem),1fr))}
+}
+#contact .ia-session {margin:2rem auto 3rem;display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,7vw,7rem);align-items:start}
+#contact .row {justify-content:space-between}
+#contact .person {justify-content:start;gap:.8rem;font:1.28rem var(--serif)}
+#contact .person img {width:64px;height:64px;border-radius:50%;object-fit:cover}
+#contact h1, #contact h2, #contact h3, #contact p {margin:0}
+#contact h1, #contact h2, #contact h3 {font-family:var(--serif);font-weight:400}
+#contact h1 {font-size:clamp(3.2rem,6.8vw,6.35rem);letter-spacing:-.063em;line-height:1.06;margin:1.5rem 0 1.25rem}
+#contact em {font-family:Baskerville,'Palatino Linotype',Georgia,serif;color:var(--blue);font-weight:400}
+#contact .lead {font:clamp(1.25rem,2vw,1.65rem)/1.38 var(--serif);letter-spacing:-.018em;max-width:27ch}
+#contact .meta {color:var(--muted);font-size:.94rem;margin:1.75rem 0}
+#contact nav {justify-content:flex-start;font-size:.92rem}
+#contact .panel {padding:clamp(1.3rem,3.4vw,2.75rem);background:white;border:1px solid #d5dde2;min-width:0}
+#contact h2 {font-size:clamp(1.85rem,3.2vw,2.75rem);line-height:1.13;letter-spacing:-.045em}
+#contact h3 {font-size:1.25rem;line-height:1.2}
+#contact small, #contact .note {color:var(--muted);font-size:.84rem}
+#contact .note {margin-top:1rem}
+#contact .month {margin:1.45rem 0 .6rem}
+#contact .arrows {display:flex}
+#contact .arrows button {width:44px;font:1.45rem var(--serif)}
+#contact .days, #contact .times {display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(.28rem,1vw,.6rem)}
+#contact .days button {color:var(--ink);padding:.75rem .1rem;font:1.55rem var(--serif);border-radius:4px}
+#contact .days span {display:block;font:500 .78rem system-ui;margin-bottom:.25rem}
+#contact .days button[aria-pressed=true], #contact .primary {background:var(--blue);color:white}
+#contact .times {grid-template-columns:repeat(3,1fr)}
+#contact .times button {border:1px solid #98aebb;border-radius:4px;font-size:.95rem;font-variant-numeric:tabular-nums}
+#contact .days button:hover:not([aria-pressed=true]), #contact .times button:hover {background:#e9f0f6}
+#contact #booking-day-title {font-size:1.12rem;margin:1.55rem 0 .85rem}
+#contact .zone {display:flex;align-items:center;gap:.55rem;margin-top:1.6rem;border-top:1px solid var(--rule);padding-top:.9rem;color:var(--muted);font-size:.85rem;flex-wrap:wrap}
+#contact select {color:var(--blue);border:none;background:transparent;max-width:100%;min-height:2rem}
+#contact .primary {display:block;padding:.75rem 1.4rem;border-radius:5px;width:100%;margin-top:1.3rem}
+#contact form label {font-size:.91rem;display:block;margin-top:.9rem}
+#contact input, #contact textarea {display:block;width:100%;color:var(--ink);font-size:1rem;background:#fcfdfe;border:1px solid #b8c6d0;padding:.6rem .7rem;margin-top:.25rem;border-radius:4px}
+#contact textarea {resize:vertical}
+#contact .edit {text-decoration:underline;font-size:.92rem}
+#contact .choice {font:1.22rem/1.45 var(--serif);margin-top:1rem;color:var(--blue)}
+#contact :focus:not(:focus-visible), #contact h2:focus {outline:none}
+@media(max-width:760px) {
+
+#contact .ia-session {display:flex;flex-direction:column;gap:1.4rem;margin:1.65rem auto}
+#contact .person img {width:44px;height:44px}
+#contact .person {font-size:1.08rem}
+#contact h1 {margin:.7rem 0;font-size:clamp(3rem,13vw,4.5rem)}
+#contact .lead {max-width:35ch;font-size:1.14rem}
+#contact .meta {margin:.75rem 0 0}
+#contact .panel {width:100%;padding:1.2rem}
+#contact .month {margin:.8rem 0 .2rem}
+#contact .times button {font-size:.88rem}
+#contact .zone {margin-top:1.15rem}
+#contact #booking-day-title {margin:1rem 0 .7rem}
+#contact nav {margin-top:1rem}
+#contact .intro {display:contents}
+#contact .intro nav {order:3;margin:0}
+}
